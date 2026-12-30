@@ -1,0 +1,64 @@
+{
+  "exp": "probe_pC_3M",
+  "kind": "gloss_probe",
+  "date": "20261112",
+  "item": "P8 pC seed 0 3M",
+  "checkpoint": "checkpoints/partC/20261112_pretrain_pC_kinetics_handvisible_regmean_3M_s0/clips_3000000.pth",
+  "checkpoint_md5": "9aab6a1fda7b99129f25ea7bd212bb92",
+  "checkpoint_clips_seen": 3000000,
+  "dev_feature_cache": "data/partC_probe/20261112_probe_pC_3M/dev",
+  "probe": {
+    "mode": "dev-cv",
+    "map": 0.06242169023042885,
+    "map_shuffled": 0.010775204881675472,
+    "prevalence_floor": 0.005267055754520934,
+    "glosses_evaluated": 1344,
+    "dev_clips": 1077,
+    "train_clips": null,
+    "ridge_lambda": 100.0,
+    "rows_per_clip_cap": 250,
+    "folds": 5,
+    "map_gloss_ci95": [
+      0.055836732021150984,
+      0.06920771960447683
+    ],
+    "map_gloss_se": 0.003399943856552738,
+    "bootstrap_reps": 1000,
+    "map_cv_repeats": [
+      0.06242752713560967,
+      0.060175627982743465,
+      0.06002735207641182,
+      0.05970375178635965,
+      0.05370564981910876,
+      0.05873486207468035,
+      0.058796021365898295,
+      0.05566124454706593,
+      0.05823995162518246,
+      0.0619024524968801
+    ],
+    "map_cv_mean": 0.05893744409099405,
+    "map_cv_std": 0.0026443413612018945,
+    "scores_file": "results/journal/20261112_probe_pC_3M/probe_scores.npz"
+  },
+  "map": 0.06242169023042885,
+  "map_shuffled": 0.010775204881675472,
+  "prevalence_floor": 0.005267055754520934,
+  "map_cv_mean": 0.05893744409099405,
+  "map_cv_std": 0.0026443413612018945,
+  "map_gloss_ci95": [
+    0.055836732021150984,
+    0.06920771960447683
+  ],
+  "map_gloss_se": 0.003399943856552738,
+  "scores_file": "results/journal/20261112_probe_pC_3M/probe_scores.npz",
+  "protocol": "dev-cv: paper Fig. 3a linear ridge (250 rows, mean-pool, standardize, lambda 100, gloss-presence macro-mAP), 5-fold CV on CSL-Daily dev; NOT comparable to the paper's 0.242/0.167",
+  "anchors_dev_cv": {
+    "SignRep (data/signrep_features)": 0.1355,
+    "Kinetics-MAE latent = start checkpoint (data/kinetics_latent_features)": 0.0325
+  },
+  "limit": null,
+  "test": false,
+  "extract_wall_hours": 3.107,
+  "gate_shared_gpu": "true",
+  "git_commit": "77663989f75d3e295270be33efb69fd0223830a4"
+}

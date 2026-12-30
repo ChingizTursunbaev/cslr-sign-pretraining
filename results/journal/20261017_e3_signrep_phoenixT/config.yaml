@@ -1,0 +1,11 @@
+# E3 feature extraction (written by loop/run_extraction.sh)
+dataset: phoenix2014-T
+encoder: signrep
+backbone: signrep
+feature_key: features
+script: scripts/extract_signrep_features.py
+frame_root: CorrNet/dataset/phoenix2014-T/features/fullFrame-256x256px
+cache: data/signrep_features_phoenixT
+window: 16
+stride: 1
+limit: 0

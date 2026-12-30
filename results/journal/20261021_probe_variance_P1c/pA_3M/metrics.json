@@ -1,0 +1,41 @@
+{
+  "kind": "gloss_probe_dev_cv",
+  "dev_features": "data/partC_probe/20261021_probe_pA_3M/dev",
+  "train_features": null,
+  "mode": "dev-cv",
+  "map": 0.03234716460345276,
+  "map_shuffled": 0.011973690178733655,
+  "prevalence_floor": 0.005267055754520934,
+  "glosses_evaluated": 1344,
+  "dev_clips": 1077,
+  "train_clips": null,
+  "ridge_lambda": 100.0,
+  "rows_per_clip_cap": 250,
+  "folds": 5,
+  "map_gloss_ci95": [
+    0.02794222064965738,
+    0.03679976564708546
+  ],
+  "map_gloss_se": 0.002256055729285748,
+  "bootstrap_reps": 1000,
+  "map_cv_repeats": [
+    0.03235551270466556,
+    0.03092566171454047,
+    0.030303464065163124,
+    0.03078429751839985,
+    0.03105197815861795,
+    0.029542034787967162,
+    0.0303366049508879,
+    0.030209904133321825,
+    0.0291501492274172,
+    0.03002525927405622
+  ],
+  "map_cv_mean": 0.030468486653503723,
+  "map_cv_std": 0.0008890908270739835,
+  "scores_file": "results/journal/20261021_probe_variance_P1c/pA_3M/probe_scores.npz",
+  "published_fig3a_paper_protocol": {
+    "SignRep": 0.2421,
+    "Kinetics-MAE (= Part C start checkpoint)": 0.1666,
+    "source": "camera-ready Fig. 3a / mech_probe_nonlinear.py (L) linear ridge"
+  }
+}

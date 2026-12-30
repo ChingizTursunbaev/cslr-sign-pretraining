@@ -1,0 +1,124 @@
+{
+  "kind": "pD_pilot_comparison",
+  "date": "20261021",
+  "criterion": "pre-registered (docs/pD_objective_spec.md): P-D 500k 'above' P-B 500k iff the lower bound of the 95% gloss-bootstrap CI of the paired per-gloss AP difference (P-D - P-B) is > 0",
+  "primary_diff": -0.024006799584006765,
+  "primary_ci95": [
+    -0.027926603959929765,
+    -0.02036865184133829
+  ],
+  "outcome": "B (not above)",
+  "probes": {
+    "P-D 500k": {
+      "results": "results/journal/20261021_probe_pD_pilot_500k",
+      "map": 0.007889485928228211,
+      "map_cv_mean": 0.007997857065270567,
+      "map_cv_std": 0.00019115878816005434,
+      "map_gloss_ci95": [
+        0.0070333257918342214,
+        0.008852148039866146
+      ],
+      "map_shuffled": 0.010253971916060969,
+      "prevalence_floor": 0.005267055754520934
+    },
+    "P-B 500k": {
+      "results": "results/journal/20261021_probe_pB_500k",
+      "map": 0.031893055441735034,
+      "map_cv_mean": 0.030488126192041075,
+      "map_cv_std": 0.0006398886316977069,
+      "map_gloss_ci95": [
+        0.027989211622778426,
+        0.036055693292488304
+      ],
+      "map_shuffled": 0.01151517266592022,
+      "prevalence_floor": 0.005267055754520934
+    },
+    "start (Kinetics-MAE)": {
+      "results": "results/journal/20261021_probe_variance_P1c/start_kinetics_mae",
+      "map": 0.032498608421649706,
+      "map_cv_mean": 0.030841757925986767,
+      "map_cv_std": 0.0008867161818898415,
+      "map_gloss_ci95": [
+        0.02845589675123938,
+        0.036625826747963344
+      ],
+      "map_shuffled": 0.011311396563599382,
+      "prevalence_floor": 0.005267055754520934
+    },
+    "SignRep latent": {
+      "results": "results/journal/20261021_probe_anchor_signrep_latent",
+      "map": 0.1561819991475334,
+      "map_cv_mean": 0.15092885849009116,
+      "map_cv_std": 0.005659091020020167,
+      "map_gloss_ci95": [
+        0.14403059988062877,
+        0.1686443482765918
+      ],
+      "map_shuffled": 0.010583362969773595,
+      "prevalence_floor": 0.005267055754520934
+    }
+  },
+  "paired": {
+    "P-D 500k - P-B 500k": {
+      "mode": "dev-cv",
+      "glosses": 1344,
+      "map_a": 0.03190016045752512,
+      "map_b": 0.007893360873518345,
+      "diff_b_minus_a": -0.024006799584006765,
+      "diff_ci95": [
+        -0.027926603959929765,
+        -0.02036865184133829
+      ],
+      "diff_se": 0.0019004386616182844,
+      "share_b_better": 0.15773809523809523,
+      "share_tie": 0.0,
+      "share_b_worse": 0.8422619047619048
+    },
+    "P-D 500k - start (Kinetics-MAE)": {
+      "mode": "dev-cv",
+      "glosses": 1344,
+      "map_a": 0.03250361704369269,
+      "map_b": 0.007893360873518345,
+      "diff_b_minus_a": -0.024610256170174344,
+      "diff_ci95": [
+        -0.028692072506892555,
+        -0.020802004798556147
+      ],
+      "diff_se": 0.001954223114226329,
+      "share_b_better": 0.1644345238095238,
+      "share_tie": 0.002232142857142857,
+      "share_b_worse": 0.8333333333333334
+    },
+    "P-B 500k - start (Kinetics-MAE)": {
+      "mode": "dev-cv",
+      "glosses": 1344,
+      "map_a": 0.03250361704369269,
+      "map_b": 0.03190016045752512,
+      "diff_b_minus_a": -0.0006034565861675765,
+      "diff_ci95": [
+        -0.002263885018165811,
+        0.0010670340112940559
+      ],
+      "diff_se": 0.0008488815477137536,
+      "share_b_better": 0.4962797619047619,
+      "share_tie": 0.011904761904761904,
+      "share_b_worse": 0.49181547619047616
+    },
+    "P-D 500k - SignRep latent": {
+      "mode": "dev-cv",
+      "glosses": 1344,
+      "map_a": 0.15618663078718692,
+      "map_b": 0.007893360873518345,
+      "diff_b_minus_a": -0.14829326991366856,
+      "diff_ci95": [
+        -0.16039062594369197,
+        -0.1361843605745243
+      ],
+      "diff_se": 0.00613509209097479,
+      "share_b_better": 0.09895833333333333,
+      "share_tie": 0.005952380952380952,
+      "share_b_worse": 0.8950892857142857
+    }
+  },
+  "git_commit": "29b9d5ba149d4cfad3f122c35c86b2818039c280"
+}

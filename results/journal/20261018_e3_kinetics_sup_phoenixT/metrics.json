@@ -1,0 +1,44 @@
+{
+  "exp": "e3_kinetics_sup_phoenixT",
+  "kind": "feature_extraction",
+  "date": "20261018",
+  "item": "E3 PHOENIX-2014T feature extraction: K400-supervised (latent)",
+  "machine": "lab1",
+  "gpu": "A100 80GB, physical device 0 (CUDA_VISIBLE_DEVICES=0, torch device 0)",
+  "dataset": "phoenix2014-T",
+  "encoder": "K400-supervised Hiera (frozen, latent)",
+  "backbone": "k400_sup",
+  "feature_key": "latent",
+  "checkpoint": "checkpoints/pretrained_encoders/hiera_base_16x224.mae_k400_ft_k400.safetensors",
+  "checkpoint_md5": "566f42903f9ec5de3444dd84b12c9a9f",
+  "cache": "data/kinetics_sup_features_phoenixT",
+  "split_counts": {
+    "train": 7096,
+    "dev": 519,
+    "test": 642
+  },
+  "expected_counts": {
+    "train": 7096,
+    "dev": 519,
+    "test": 642
+  },
+  "feature_dim": 768,
+  "window": 16,
+  "stride": 1,
+  "verified": "file set == index, shape (max(num_frames,16)-15, 768), finite, labels == gloss ids",
+  "limit": null,
+  "test": false,
+  "shared_gpu": true,
+  "gate_shared_gpu": "true",
+  "other_gpu_pids_seen": [
+    85195,
+    632648,
+    2432600,
+    3053365,
+    3238988
+  ],
+  "wall_hours": 13.87,
+  "gpu_hours": null,
+  "git_commit": "b85e9a9c5b637a32b5cecc66c6fe359f94c52183",
+  "git_dirty": true
+}

@@ -1,0 +1,39 @@
+{
+  "corpus": "hand-visible Kinetics (port)",
+  "windows": 2000,
+  "sampling": "default_rng(0), 2,000 clips without replacement, frame_indices with the same rng",
+  "coverage_conf05": {
+    "rh_kpt": 0.1511547619047619,
+    "lh_kpt": 0.11913839285714285,
+    "rh_ang": 0.3384776785714286,
+    "lh_ang": 0.3193410714285715,
+    "rh_dist": 0.28635738636363633,
+    "lh_dist": 0.27907784090909094,
+    "body_dist": 0.22052817234848485,
+    "act": 0.57025,
+    "body_kpt": 0.530108606557377,
+    "body_ang": 0.5762389705882354
+  },
+  "coverage_conf03": {
+    "rh_kpt": 0.42043601190476193,
+    "lh_kpt": 0.36872321428571425,
+    "rh_ang": 0.5458875,
+    "lh_ang": 0.5133964285714286,
+    "rh_dist": 0.49521136363636364,
+    "lh_dist": 0.47332159090909093,
+    "body_dist": 0.40586505681818186,
+    "act": 0.7225,
+    "body_kpt": 0.6648724385245903,
+    "body_ang": 0.7093492647058823
+  },
+  "per_frame": {
+    "shoulders": 0.92853125,
+    "rhand": 0.55440625,
+    "lhand": 0.530125,
+    "anyhand": 0.80759375,
+    "rule": 0.76959375,
+    "body_masked": 0.3083503289473684,
+    "rhand_masked": 0.5285282738095238,
+    "lhand_masked": 0.5478139880952381
+  }
+}

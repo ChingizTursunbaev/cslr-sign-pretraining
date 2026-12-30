@@ -1,0 +1,15 @@
+{
+  "corpus": "how2sign",
+  "seed": 0,
+  "clips_seen": 29984,
+  "steps": 937,
+  "budget_clips": 30000,
+  "stopped_early": false,
+  "wall_min": 6.843308746814728,
+  "clips_per_s_overall": 73.02510405743978,
+  "first_logged_loss": 0.23724870383739471,
+  "last_logged_loss": 0.10828015953302383,
+  "git_commit": "dd13bb85fba916911495e5ab70af9038990c9668",
+  "shared_gpu": true,
+  "checkpoint_dir": "checkpoints/partC/20261019_pilot_pretrain_how2sign_s0"
+}

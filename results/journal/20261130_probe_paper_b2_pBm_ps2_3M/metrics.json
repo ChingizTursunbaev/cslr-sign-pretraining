@@ -1,0 +1,29 @@
+{
+  "kind": "gloss_probe_paper",
+  "dev_features": "data/partC_b2_pBm_ps2_3M_csl/dev",
+  "train_features": "data/partC_b2_pBm_ps2_3M_csl/train",
+  "mode": "paper",
+  "map": 0.17563868589019302,
+  "map_shuffled": 0.01089318680081923,
+  "prevalence_floor": 0.005267055754520934,
+  "glosses_evaluated": 1344,
+  "dev_clips": 1077,
+  "train_clips": 12000,
+  "ridge_lambda": 100.0,
+  "rows_per_clip_cap": 250,
+  "folds": null,
+  "map_gloss_ci95": [
+    0.16287012606956927,
+    0.1880463854342632
+  ],
+  "map_gloss_se": 0.006642544051179828,
+  "bootstrap_reps": 1000,
+  "map_cv_repeats": null,
+  "map_cv_mean": null,
+  "map_cv_std": null,
+  "published_fig3a_paper_protocol": {
+    "SignRep": 0.2421,
+    "Kinetics-MAE (= Part C start checkpoint)": 0.1666,
+    "source": "camera-ready Fig. 3a / mech_probe_nonlinear.py (L) linear ridge"
+  }
+}

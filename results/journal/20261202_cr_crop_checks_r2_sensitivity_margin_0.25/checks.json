@@ -1,0 +1,73 @@
+{
+  "created": "2026-12-02T19:33:43",
+  "commit": "742d932a8b8c2afd5f35a6b8ac9b2f9ddd6e30ba",
+  "clips": 26051,
+  "raw_sizes": {
+    "1280x720": 26003,
+    "1920x1080": 48
+  },
+  "rule": {
+    "points": "0-5, 8-18, 19-60 (hips excluded)",
+    "conf": 0.5,
+    "extent": "union over all frames",
+    "margin": "0.25 x median shoulder width",
+    "exceed": "shift inside; if side > frame dimension: pad black",
+    "fallback": "both shoulders valid in < 10% of frames -> corpus-median box",
+    "corpus_median_box_rel": [
+      0.5328125,
+      0.5666666666666667,
+      0.8222222222222222
+    ]
+  },
+  "check1_hand_keypoints": {
+    "valid": 100262759,
+    "outside_box": 158851,
+    "share": 0.0015843469857038345
+  },
+  "check2_padded": {
+    "clips": 1364,
+    "share": 0.052358834593681625,
+    "max_pad_fraction_of_side": 0.3321579689703808,
+    "median_pad_fraction_of_side": 0.06715516727294413
+  },
+  "side_over_frame_height": {
+    "median": 0.8222222222222222,
+    "p10": 0.6972222222222222,
+    "p90": 0.9416666666666667,
+    "max": 1.975
+  },
+  "check3_fallback": {
+    "clips": 1
+  },
+  "check4_mask_unit_overlap": {
+    "uncropped": {
+      "mean": 0.36428443877551026,
+      "median": 0.3596938775510204,
+      "p10": 0.28316326530612246,
+      "p90": 0.4390306122448983
+    },
+    "cropped": {
+      "mean": 0.6950612244897959,
+      "median": 0.7040816326530612,
+      "p10": 0.5306122448979592,
+      "p90": 0.8571428571428571
+    }
+  },
+  "check4_threshold": 0.7,
+  "check4_pass": false,
+  "check5_rrc_hands_cut": {
+    "uncropped": {
+      "hands": 656788,
+      "hands_cut": 12427,
+      "hands_cut_share": 0.018920869443412487
+    },
+    "cropped": {
+      "hands": 656817,
+      "hands_cut": 28022,
+      "hands_cut_share": 0.04266332935962376
+    }
+  },
+  "check6_rendered": [],
+  "windows": 2000,
+  "runtime_s": 130.4
+}

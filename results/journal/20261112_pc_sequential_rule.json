@@ -1,0 +1,19 @@
+{
+ "csl": {
+  "d_pC_minus_pDprime": 6.599999999999994,
+  "every_pDprime_run_better": true,
+  "threshold": 5.34,
+  "condition_met": true
+ },
+ "phoenix": {
+  "d_pC_minus_pDprime": 4.733333333333334,
+  "every_pDprime_run_better": true,
+  "threshold": 2.54,
+  "condition_met": true
+ },
+ "decision": "seed 1 not run",
+ "computed_at": "2026-11-19T11:11:29",
+ "command": "python scripts/pc_stats.py --sequential",
+ "git_commit": "9e4d74338d8390bfdb899ae98ca08de1f09bba5b",
+ "rule": "prereg/pc_decision_rule.md Addendum 3"
+}

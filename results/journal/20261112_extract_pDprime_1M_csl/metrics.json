@@ -1,0 +1,52 @@
+{
+  "exp": "extract_pDprime_1M_csl",
+  "kind": "feature_extraction",
+  "date": "20261112",
+  "item": "P8 section 9 pDprime seed 0 1M csl",
+  "dataset": "CSL-Daily",
+  "checkpoint": "checkpoints/partC/20261112_pretrain_pDprime_how2sign_matched_regmean_3M_s0/clips_1000000.pth",
+  "checkpoint_md5": "eea850132557eef2006f26e51fc402fe",
+  "feature_key": "latent",
+  "cache": "data/partC_pDprime_1M_csl",
+  "split_counts": {
+    "train": 18401,
+    "dev": 1077,
+    "test": 1176
+  },
+  "expected_counts": {
+    "train": 18401,
+    "dev": 1077,
+    "test": 1176
+  },
+  "feature_dim": 768,
+  "window": 16,
+  "stride": 1,
+  "verified": "file set == index, shape (max(num_frames,16)-15, 768), finite, labels == gloss ids",
+  "limit": null,
+  "shards": 2,
+  "test": false,
+  "shared_gpu": true,
+  "gate_shared_gpu": "true",
+  "other_gpu_pids_seen": [
+    709906,
+    747630,
+    751691,
+    1139889,
+    2175820,
+    2175821,
+    2354507,
+    2354508,
+    2505929,
+    2505930,
+    2711277,
+    2731124,
+    2731125,
+    2859253,
+    2899686,
+    2902781
+  ],
+  "wall_hours": 36.684,
+  "gpu_hours": null,
+  "git_commit": "9e4d74338d8390bfdb899ae98ca08de1f09bba5b",
+  "git_dirty": true
+}

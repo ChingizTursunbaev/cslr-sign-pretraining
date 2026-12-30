@@ -1,0 +1,35 @@
+{
+  "exp": "extract_pB_3M_phoenix",
+  "kind": "feature_extraction",
+  "date": "20261028",
+  "item": "P4b PHOENIX-2014 P-B",
+  "dataset": "phoenix2014",
+  "checkpoint": "checkpoints/partC/20261020_pretrain_pB_how2sign_3M_s0/clips_3000000.pth",
+  "checkpoint_md5": "2c580e05540297e38581daf3da96960e",
+  "feature_key": "latent",
+  "cache": "data/partC_pB_3M_phoenix",
+  "split_counts": {
+    "train": 5671,
+    "dev": 540,
+    "test": 629
+  },
+  "expected_counts": {
+    "train": 5671,
+    "dev": 540,
+    "test": 629
+  },
+  "feature_dim": 768,
+  "window": 16,
+  "stride": 1,
+  "verified": "file set == index, shape (max(num_frames,16)-15, 768), finite, labels == gloss ids",
+  "limit": null,
+  "shards": 2,
+  "test": false,
+  "shared_gpu": false,
+  "gate_shared_gpu": "false",
+  "other_gpu_pids_seen": [],
+  "wall_hours": 5.914,
+  "gpu_hours": 5.914,
+  "git_commit": "40748a24d7f91f00743c09437732095e7e8a82cc",
+  "git_dirty": false
+}

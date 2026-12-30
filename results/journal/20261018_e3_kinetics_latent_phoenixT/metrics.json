@@ -1,0 +1,44 @@
+{
+  "exp": "e3_kinetics_latent_phoenixT",
+  "kind": "feature_extraction",
+  "date": "20261018",
+  "item": "E3 PHOENIX-2014T feature extraction: Kinetics-MAE (latent)",
+  "machine": "lab1",
+  "gpu": "A100 80GB, physical device 0 (CUDA_VISIBLE_DEVICES=0, torch device 0)",
+  "dataset": "phoenix2014-T",
+  "encoder": "Kinetics-MAE Hiera (frozen, latent)",
+  "backbone": "kinetics",
+  "feature_key": "latent",
+  "checkpoint": "checkpoints/pretrained_encoders/kinetics_mae_hiera_base_16x224.pth",
+  "checkpoint_md5": "50bd5631a45e8288d76ebb748a2a346a",
+  "cache": "data/kinetics_latent_features_phoenixT",
+  "split_counts": {
+    "train": 7096,
+    "dev": 519,
+    "test": 642
+  },
+  "expected_counts": {
+    "train": 7096,
+    "dev": 519,
+    "test": 642
+  },
+  "feature_dim": 768,
+  "window": 16,
+  "stride": 1,
+  "verified": "file set == index, shape (max(num_frames,16)-15, 768), finite, labels == gloss ids",
+  "limit": null,
+  "test": false,
+  "shared_gpu": true,
+  "gate_shared_gpu": "true",
+  "other_gpu_pids_seen": [
+    605527,
+    632648,
+    3555586,
+    4173678,
+    4174263
+  ],
+  "wall_hours": 11.24,
+  "gpu_hours": null,
+  "git_commit": "5e6a1498678d9eece599daa281cd9cd278e76a22",
+  "git_dirty": true
+}

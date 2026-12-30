@@ -1,0 +1,11 @@
+# Machine paths, read by corrnet_ext/lora_slr.py (select another file with JOURNAL_MACHINE=<name>).
+# tools/set_root.py replaces the repository placeholder; set the dataset roots by hand.
+root: /path/to/repo
+frames:
+  csl_daily: /path/to/repo/data/CSL-Daily_256x256px
+  phoenix2014_root: /path/to/phoenix-2014/phoenix-2014-multisigner
+  phoenix2014T_root: /path/to/repo/data/PHOENIX-2014-T_256x256px
+checkpoints:
+  signrep: /path/to/repo/checkpoints/pretrained_encoders/signrep_ckpt.pt
+  kinetics_mae: /path/to/repo/checkpoints/pretrained_encoders/kinetics_mae_hiera_base_16x224.pth
+  kinetics_sup_safetensors: /path/to/repo/checkpoints/pretrained_encoders/hiera_base_16x224.mae_k400_ft_k400.safetensors

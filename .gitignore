@@ -1,0 +1,23 @@
+logs/
+work_dir/
+*.pt
+*.pth
+*.safetensors
+*.npz
+*.npy
+__pycache__/
+*.pyc
+.pytest_cache/
+/CorrNet/
+/SignRep/
+/checkpoints/
+/data/*
+!/data/subsets/
+/paper/
+# under OSF embargo: added upon acceptance
+/prereg/*_OSF.md
+/prereg/b2_matched_settings.md
+/prereg/c1_signer_crop.md
+# port of OpenPose: its licence restricts distribution of derivatives
+/scripts/openpose_torch.py
+/tests/test_openpose_torch.py

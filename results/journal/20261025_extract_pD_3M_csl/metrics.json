@@ -1,0 +1,46 @@
+{
+  "exp": "extract_pD_3M_csl",
+  "kind": "feature_extraction",
+  "date": "20261025",
+  "item": "P2c CSL-Daily",
+  "dataset": "CSL-Daily",
+  "checkpoint": "checkpoints/partC/20261022_pretrain_pD_how2sign_regmean_3M_s0/clips_3000000.pth",
+  "checkpoint_md5": "47066dc81cd87a45e8b5b1ff07b2ee26",
+  "feature_key": "latent",
+  "cache": "data/partC_pD_3M_csl",
+  "split_counts": {
+    "train": 18401,
+    "dev": 1077,
+    "test": 1176
+  },
+  "expected_counts": {
+    "train": 18401,
+    "dev": 1077,
+    "test": 1176
+  },
+  "feature_dim": 768,
+  "window": 16,
+  "stride": 1,
+  "verified": "file set == index, shape (max(num_frames,16)-15, 768), finite, labels == gloss ids",
+  "limit": null,
+  "shards": 2,
+  "test": false,
+  "shared_gpu": true,
+  "gate_shared_gpu": "true",
+  "other_gpu_pids_seen": [
+    1822209,
+    2157754,
+    2161717,
+    2488593,
+    2492517,
+    2832708,
+    2839971,
+    3204502,
+    3223933,
+    3575424
+  ],
+  "wall_hours": 17.008,
+  "gpu_hours": null,
+  "git_commit": "770fa7ae1558121cd795b756b153f513b609e844",
+  "git_dirty": true
+}

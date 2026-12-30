@@ -1,0 +1,15 @@
+{
+  "corpus": "how2sign",
+  "seed": 0,
+  "clips_seen": 3000000,
+  "steps": 93750,
+  "budget_clips": 3000000,
+  "stopped_early": false,
+  "wall_min": 1102.973261543115,
+  "clips_per_s_overall": 45.33201460391478,
+  "first_logged_loss": 0.26716694235801697,
+  "last_logged_loss": 0.08069542050361633,
+  "git_commit": "a8f0042cf7d0b011fa122b2f5f0888d1051ca897",
+  "shared_gpu": true,
+  "checkpoint_dir": "checkpoints/partC/20261020_pretrain_pB_how2sign_3M_s0"
+}

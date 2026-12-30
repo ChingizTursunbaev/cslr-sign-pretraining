@@ -1,0 +1,30 @@
+{
+  "kind": "pc_timing_pilot",
+  "date": "20261111",
+  "frame_requirements": {
+    "list": "data/subsets/kinetics_pA_usable-how2sign-duration_seed0.tsv",
+    "clips": 20163,
+    "frames": 5310907,
+    "reachable_frames": 5253749,
+    "skippable_fraction": 0.01076,
+    "fixed_grid_t0_needed_fraction": 0.2725,
+    "fps_counts": {
+      "30": 13922,
+      "25": 2679,
+      "24": 1317,
+      "15": 953,
+      "29": 278,
+      "10": 147,
+      "20": 132,
+      "12": 79
+    }
+  },
+  "timing": null,
+  "pass_rate": {
+    "clips": 500,
+    "passed": 35,
+    "rate": 0.07,
+    "pool_clips": 52196,
+    "needed_rate_for_53.7h_if_10s_clips": 0.37
+  }
+}

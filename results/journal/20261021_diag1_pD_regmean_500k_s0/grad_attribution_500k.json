@@ -1,0 +1,205 @@
+{
+  "kind": "grad_attribution",
+  "checkpoint": "/path/to/repo/checkpoints/partC/20261021_diag1_pD_regmean_500k_s0/clips_500000.pth",
+  "clips_seen": 500000,
+  "reg_norm": "mean",
+  "signrep_off": [],
+  "ema_matched": 0.4997834715915256,
+  "ema_unmatched": 0.49956760120548016,
+  "batches": 4,
+  "windows_per_batch": 32,
+  "seed": 1000,
+  "mask_ratio": 0.8,
+  "per_batch": [
+    {
+      "recon": {
+        "value": 2.4144365787506104,
+        "grad_norm_encoder": 7.1161675453186035,
+        "grad_norm_fc": 0.9930140972137451
+      },
+      "var": {
+        "value": 0.06535930931568146,
+        "grad_norm_encoder": 0.5625898838043213,
+        "grad_norm_fc": 0.16511361300945282
+      },
+      "cov": {
+        "value": 0.12547729909420013,
+        "grad_norm_encoder": 0.6374865174293518,
+        "grad_norm_fc": 0.15577930212020874
+      },
+      "adv": {
+        "value": 0.00012943506590090692,
+        "grad_norm_encoder": 0.019745489582419395,
+        "grad_norm_fc": 0.0019667083397507668
+      },
+      "total": {
+        "value": 2.605402708053589,
+        "grad_norm_encoder": 7.0778889656066895,
+        "grad_norm_fc": 1.0022592544555664
+      },
+      "adv_gate_open": true
+    },
+    {
+      "recon": {
+        "value": 2.0700831413269043,
+        "grad_norm_encoder": 7.230824947357178,
+        "grad_norm_fc": 0.8394808173179626
+      },
+      "var": {
+        "value": 0.06687920540571213,
+        "grad_norm_encoder": 0.5655414462089539,
+        "grad_norm_fc": 0.1693803369998932
+      },
+      "cov": {
+        "value": 0.13796472549438477,
+        "grad_norm_encoder": 0.6429666876792908,
+        "grad_norm_fc": 0.1825403869152069
+      },
+      "adv": {
+        "value": 6.14501113886945e-05,
+        "grad_norm_encoder": 0.006809125654399395,
+        "grad_norm_fc": 0.0012886044569313526
+      },
+      "total": {
+        "value": 2.2749886512756348,
+        "grad_norm_encoder": 7.3485822677612305,
+        "grad_norm_fc": 0.8564130067825317
+      },
+      "adv_gate_open": true
+    },
+    {
+      "recon": {
+        "value": 2.291661500930786,
+        "grad_norm_encoder": 10.106646537780762,
+        "grad_norm_fc": 1.0109429359436035
+      },
+      "var": {
+        "value": 0.07014938443899155,
+        "grad_norm_encoder": 0.6146568059921265,
+        "grad_norm_fc": 0.16897866129875183
+      },
+      "cov": {
+        "value": 0.12402977794408798,
+        "grad_norm_encoder": 0.6736928820610046,
+        "grad_norm_fc": 0.16321925818920135
+      },
+      "adv": {
+        "value": 0.00014621648006141186,
+        "grad_norm_encoder": 0.018381284549832344,
+        "grad_norm_fc": 0.002114605624228716
+      },
+      "total": {
+        "value": 2.4859869480133057,
+        "grad_norm_encoder": 10.084270477294922,
+        "grad_norm_fc": 1.0246862173080444
+      },
+      "adv_gate_open": true
+    },
+    {
+      "recon": {
+        "value": 2.3475685119628906,
+        "grad_norm_encoder": 7.305542469024658,
+        "grad_norm_fc": 0.8813779950141907
+      },
+      "var": {
+        "value": 0.07091410458087921,
+        "grad_norm_encoder": 0.5681977868080139,
+        "grad_norm_fc": 0.1687760353088379
+      },
+      "cov": {
+        "value": 0.13156533241271973,
+        "grad_norm_encoder": 0.6472504734992981,
+        "grad_norm_fc": 0.15990321338176727
+      },
+      "adv": {
+        "value": 0.0001444896188331768,
+        "grad_norm_encoder": 0.006221693940460682,
+        "grad_norm_fc": 0.0020982965361326933
+      },
+      "total": {
+        "value": 2.550192356109619,
+        "grad_norm_encoder": 7.211400985717773,
+        "grad_norm_fc": 0.8894392251968384
+      },
+      "adv_gate_open": true
+    }
+  ],
+  "summary": {
+    "recon": {
+      "value": {
+        "mean": 2.280937433242798,
+        "sd": 0.14926068979009924
+      },
+      "grad_norm_encoder": {
+        "mean": 7.9397953748703,
+        "sd": 1.4466654277429685
+      },
+      "grad_norm_fc": {
+        "mean": 0.9312039613723755,
+        "sd": 0.08381439621201331
+      },
+      "encoder_norm_over_recon": 1.0
+    },
+    "var": {
+      "value": {
+        "mean": 0.06832550093531609,
+        "sd": 0.0026405481345196284
+      },
+      "grad_norm_encoder": {
+        "mean": 0.5777464807033539,
+        "sd": 0.024713255313691923
+      },
+      "grad_norm_fc": {
+        "mean": 0.16806216165423393,
+        "sd": 0.0019816754313529313
+      },
+      "encoder_norm_over_recon": 0.07276591567232822
+    },
+    "cov": {
+      "value": {
+        "mean": 0.12975928373634815,
+        "sd": 0.006370602152729594
+      },
+      "grad_norm_encoder": {
+        "mean": 0.6503491401672363,
+        "sd": 0.01606735499032933
+      },
+      "grad_norm_fc": {
+        "mean": 0.16536054015159607,
+        "sd": 0.011850664692334346
+      },
+      "encoder_norm_over_recon": 0.0819100631013252
+    },
+    "adv": {
+      "value": {
+        "mean": 0.00012039781904604752,
+        "sd": 4.001467290208197e-05
+      },
+      "grad_norm_encoder": {
+        "mean": 0.012789398431777954,
+        "sd": 0.007269910573279558
+      },
+      "grad_norm_fc": {
+        "mean": 0.0018670537392608821,
+        "sd": 0.00039127559702532415
+      },
+      "encoder_norm_over_recon": 0.0016107969825339325
+    },
+    "total": {
+      "value": {
+        "mean": 2.479142665863037,
+        "sd": 0.14458603276066115
+      },
+      "grad_norm_encoder": {
+        "mean": 7.930535674095154,
+        "sd": 1.4400699611687209
+      },
+      "grad_norm_fc": {
+        "mean": 0.9431994259357452,
+        "sd": 0.08276513405588959
+      },
+      "encoder_norm_over_recon": 0.9988337607787156
+    }
+  },
+  "shared_gpu": true
+}

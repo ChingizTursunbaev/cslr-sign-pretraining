@@ -1,0 +1,505 @@
+{
+  "kind": "l1_cost_probe",
+  "n_sample": 12,
+  "variants": {
+    "lora_ckpt": {
+      "per_video": [
+        {
+          "fileid": "S006182_P0009_T00",
+          "kind": "sample",
+          "frames": 177,
+          "clips": 81,
+          "train_s": 11.057751178741455,
+          "train_peak_alloc_gb": 5.596463203430176,
+          "train_peak_reserved_gb": 5.837890625,
+          "eval_s": 2.655055284500122,
+          "eval_peak_alloc_gb": 1.7512316703796387,
+          "warmup": true
+        },
+        {
+          "fileid": "S000127_P0008_T00",
+          "kind": "sample",
+          "frames": 94,
+          "clips": 40,
+          "train_s": 4.332048416137695,
+          "train_peak_alloc_gb": 5.1713409423828125,
+          "train_peak_reserved_gb": 5.837890625,
+          "eval_s": 0.9792256355285645,
+          "eval_peak_alloc_gb": 1.289966106414795
+        },
+        {
+          "fileid": "S004005_P0001_T00",
+          "kind": "sample",
+          "frames": 98,
+          "clips": 42,
+          "train_s": 4.814568519592285,
+          "train_peak_alloc_gb": 5.193079948425293,
+          "train_peak_reserved_gb": 5.837890625,
+          "eval_s": 1.0232398509979248,
+          "eval_peak_alloc_gb": 1.3122172355651855
+        },
+        {
+          "fileid": "S004883_P0007_T00",
+          "kind": "sample",
+          "frames": 121,
+          "clips": 53,
+          "train_s": 7.511507749557495,
+          "train_peak_alloc_gb": 5.305533409118652,
+          "train_peak_reserved_gb": 5.837890625,
+          "eval_s": 0.8518948554992676,
+          "eval_peak_alloc_gb": 1.4371886253356934
+        },
+        {
+          "fileid": "S002222_P0007_T00",
+          "kind": "sample",
+          "frames": 154,
+          "clips": 70,
+          "train_s": 8.012794733047485,
+          "train_peak_alloc_gb": 5.475797653198242,
+          "train_peak_reserved_gb": 5.837890625,
+          "eval_s": 1.9966700077056885,
+          "eval_peak_alloc_gb": 1.6265101432800293
+        },
+        {
+          "fileid": "S001331_P0008_T00",
+          "kind": "sample",
+          "frames": 113,
+          "clips": 49,
+          "train_s": 6.102388858795166,
+          "train_peak_alloc_gb": 5.263814926147461,
+          "train_peak_reserved_gb": 5.837890625,
+          "eval_s": 1.317955493927002,
+          "eval_peak_alloc_gb": 1.527238368988037
+        },
+        {
+          "fileid": "S001994_P0000_T00",
+          "kind": "sample",
+          "frames": 118,
+          "clips": 52,
+          "train_s": 6.162773132324219,
+          "train_peak_alloc_gb": 5.43068790435791,
+          "train_peak_reserved_gb": 5.841796875,
+          "eval_s": 1.1115403175354004,
+          "eval_peak_alloc_gb": 1.5615935325622559
+        },
+        {
+          "fileid": "S000298_P0000_T00",
+          "kind": "sample",
+          "frames": 129,
+          "clips": 57,
+          "train_s": 6.644227027893066,
+          "train_peak_alloc_gb": 5.480319976806641,
+          "train_peak_reserved_gb": 5.841796875,
+          "eval_s": 2.051084518432617,
+          "eval_peak_alloc_gb": 1.6171660423278809
+        },
+        {
+          "fileid": "S005006_P0006_T00",
+          "kind": "sample",
+          "frames": 107,
+          "clips": 46,
+          "train_s": 5.658739328384399,
+          "train_peak_alloc_gb": 5.369747161865234,
+          "train_peak_reserved_gb": 5.841796875,
+          "eval_s": 1.1045773029327393,
+          "eval_peak_alloc_gb": 1.4939970970153809
+        },
+        {
+          "fileid": "S005940_P0000_T00",
+          "kind": "sample",
+          "frames": 46,
+          "clips": 16,
+          "train_s": 2.397892475128174,
+          "train_peak_alloc_gb": 5.068315505981445,
+          "train_peak_reserved_gb": 5.841796875,
+          "eval_s": 0.5467793941497803,
+          "eval_peak_alloc_gb": 1.158017635345459
+        },
+        {
+          "fileid": "S006812_P0007_T00",
+          "kind": "sample",
+          "frames": 192,
+          "clips": 89,
+          "train_s": 10.748204946517944,
+          "train_peak_alloc_gb": 5.80463981628418,
+          "train_peak_reserved_gb": 6.640625,
+          "eval_s": 2.9440126419067383,
+          "eval_peak_alloc_gb": 1.9754996299743652
+        },
+        {
+          "fileid": "S000506_P0004_T00",
+          "kind": "sample",
+          "frames": 86,
+          "clips": 36,
+          "train_s": 5.457819700241089,
+          "train_peak_alloc_gb": 5.267988204956055,
+          "train_peak_reserved_gb": 6.640625,
+          "eval_s": 1.0262815952301025,
+          "eval_peak_alloc_gb": 1.3811278343200684
+        },
+        {
+          "fileid": "S005786_P0009_T00",
+          "kind": "longest",
+          "frames": 493,
+          "clips": 239,
+          "train_s": 29.812552213668823,
+          "train_peak_alloc_gb": 7.319585800170898,
+          "train_peak_reserved_gb": 8.787109375,
+          "eval_s": 6.5360870361328125,
+          "eval_peak_alloc_gb": 3.6592040061950684
+        }
+      ],
+      "summary": {
+        "mean_frames": 114.36363636363636,
+        "mean_train_s": 6.16754226251082,
+        "mean_eval_s": 1.3593874194405295,
+        "train_s_per_clip": 0.1233508452502164,
+        "eval_s_per_clip": 0.027187748388810593,
+        "peak_alloc_gb": 7.319585800170898,
+        "peak_reserved_gb": 8.787109375,
+        "param_counts": {
+          "lora": 436992,
+          "fc": 591360,
+          "head": 17010688,
+          "frozen": 50783424,
+          "total": 68822464,
+          "unused": 4269545,
+          "trainable": 18039040
+        }
+      }
+    },
+    "lora_ckpt_chunk8": {
+      "per_video": [
+        {
+          "fileid": "S006182_P0009_T00",
+          "kind": "sample",
+          "frames": 177,
+          "clips": 81,
+          "train_s": 6.29376220703125,
+          "train_peak_alloc_gb": 9.88686466217041,
+          "train_peak_reserved_gb": 10.388671875,
+          "eval_s": 2.19030499458313,
+          "eval_peak_alloc_gb": 2.2123231887817383,
+          "warmup": true
+        },
+        {
+          "fileid": "S000127_P0008_T00",
+          "kind": "sample",
+          "frames": 94,
+          "clips": 40,
+          "train_s": 2.999070644378662,
+          "train_peak_alloc_gb": 9.465356826782227,
+          "train_peak_reserved_gb": 10.388671875,
+          "eval_s": 1.0872411727905273,
+          "eval_peak_alloc_gb": 1.7509660720825195
+        },
+        {
+          "fileid": "S004005_P0001_T00",
+          "kind": "sample",
+          "frames": 98,
+          "clips": 42,
+          "train_s": 4.295588731765747,
+          "train_peak_alloc_gb": 9.487648963928223,
+          "train_peak_reserved_gb": 10.388671875,
+          "eval_s": 1.209869146347046,
+          "eval_peak_alloc_gb": 1.7722444534301758
+        },
+        {
+          "fileid": "S004883_P0007_T00",
+          "kind": "sample",
+          "frames": 121,
+          "clips": 53,
+          "train_s": 5.694717168807983,
+          "train_peak_alloc_gb": 9.59556770324707,
+          "train_peak_reserved_gb": 10.388671875,
+          "eval_s": 1.093440055847168,
+          "eval_peak_alloc_gb": 1.8972978591918945
+        },
+        {
+          "fileid": "S002222_P0007_T00",
+          "kind": "sample",
+          "frames": 154,
+          "clips": 70,
+          "train_s": 7.916982412338257,
+          "train_peak_alloc_gb": 9.76688003540039,
+          "train_peak_reserved_gb": 10.388671875,
+          "eval_s": 1.606968641281128,
+          "eval_peak_alloc_gb": 2.0861902236938477
+        },
+        {
+          "fileid": "S001331_P0008_T00",
+          "kind": "sample",
+          "frames": 113,
+          "clips": 49,
+          "train_s": 4.502259016036987,
+          "train_peak_alloc_gb": 9.556365966796875,
+          "train_peak_reserved_gb": 10.388671875,
+          "eval_s": 1.558485746383667,
+          "eval_peak_alloc_gb": 1.9870061874389648
+        },
+        {
+          "fileid": "S001994_P0000_T00",
+          "kind": "sample",
+          "frames": 118,
+          "clips": 52,
+          "train_s": 5.769439697265625,
+          "train_peak_alloc_gb": 9.72091007232666,
+          "train_peak_reserved_gb": 10.392578125,
+          "eval_s": 1.097200632095337,
+          "eval_peak_alloc_gb": 2.019045829772949
+        },
+        {
+          "fileid": "S000298_P0000_T00",
+          "kind": "sample",
+          "frames": 129,
+          "clips": 57,
+          "train_s": 5.68358039855957,
+          "train_peak_alloc_gb": 9.771431922912598,
+          "train_peak_reserved_gb": 10.392578125,
+          "eval_s": 1.5479204654693604,
+          "eval_peak_alloc_gb": 2.077151298522949
+        },
+        {
+          "fileid": "S005006_P0006_T00",
+          "kind": "sample",
+          "frames": 107,
+          "clips": 46,
+          "train_s": 4.319971799850464,
+          "train_peak_alloc_gb": 9.661502838134766,
+          "train_peak_reserved_gb": 10.392578125,
+          "eval_s": 1.1241064071655273,
+          "eval_peak_alloc_gb": 1.954472541809082
+        },
+        {
+          "fileid": "S005940_P0000_T00",
+          "kind": "sample",
+          "frames": 46,
+          "clips": 16,
+          "train_s": 2.0219838619232178,
+          "train_peak_alloc_gb": 9.357988357543945,
+          "train_peak_reserved_gb": 10.392578125,
+          "eval_s": 0.534550666809082,
+          "eval_peak_alloc_gb": 1.6160459518432617
+        },
+        {
+          "fileid": "S006812_P0007_T00",
+          "kind": "sample",
+          "frames": 192,
+          "clips": 89,
+          "train_s": 8.086302042007446,
+          "train_peak_alloc_gb": 10.095245361328125,
+          "train_peak_reserved_gb": 11.19140625,
+          "eval_s": 2.266655921936035,
+          "eval_peak_alloc_gb": 2.4346113204956055
+        },
+        {
+          "fileid": "S000506_P0004_T00",
+          "kind": "sample",
+          "frames": 86,
+          "clips": 36,
+          "train_s": 4.717764616012573,
+          "train_peak_alloc_gb": 9.561355590820312,
+          "train_peak_reserved_gb": 11.19140625,
+          "eval_s": 0.6494970321655273,
+          "eval_peak_alloc_gb": 1.8394651412963867
+        },
+        {
+          "fileid": "S005786_P0009_T00",
+          "kind": "longest",
+          "frames": 493,
+          "clips": 239,
+          "train_s": 22.22589874267578,
+          "train_peak_alloc_gb": 11.611764907836914,
+          "train_peak_reserved_gb": 13.337890625,
+          "eval_s": 5.739270448684692,
+          "eval_peak_alloc_gb": 4.119009971618652
+        }
+      ],
+      "summary": {
+        "mean_frames": 114.36363636363636,
+        "mean_train_s": 5.0916054899042305,
+        "mean_eval_s": 1.2523578080264004,
+        "train_s_per_clip": 0.1018321097980846,
+        "eval_s_per_clip": 0.02504715616052801,
+        "peak_alloc_gb": 11.611764907836914,
+        "peak_reserved_gb": 13.337890625,
+        "param_counts": {
+          "lora": 436992,
+          "fc": 591360,
+          "head": 17010688,
+          "frozen": 50783424,
+          "total": 68822464,
+          "unused": 4269545,
+          "trainable": 18039040
+        }
+      }
+    },
+    "lora_ckpt_chunk16": {
+      "per_video": [
+        {
+          "fileid": "S006182_P0009_T00",
+          "kind": "sample",
+          "frames": 177,
+          "clips": 81,
+          "train_s": 8.137785911560059,
+          "train_peak_alloc_gb": 18.469494819641113,
+          "train_peak_reserved_gb": 19.41796875,
+          "eval_s": 1.8556597232818604,
+          "eval_peak_alloc_gb": 3.1326980590820312,
+          "warmup": true
+        },
+        {
+          "fileid": "S000127_P0008_T00",
+          "kind": "sample",
+          "frames": 94,
+          "clips": 40,
+          "train_s": 3.6999053955078125,
+          "train_peak_alloc_gb": 18.050302505493164,
+          "train_peak_reserved_gb": 19.41796875,
+          "eval_s": 1.040834665298462,
+          "eval_peak_alloc_gb": 2.6722373962402344
+        },
+        {
+          "fileid": "S004005_P0001_T00",
+          "kind": "sample",
+          "frames": 98,
+          "clips": 42,
+          "train_s": 3.4718360900878906,
+          "train_peak_alloc_gb": 18.071234703063965,
+          "train_peak_reserved_gb": 19.419921875,
+          "eval_s": 1.163381814956665,
+          "eval_peak_alloc_gb": 2.6929359436035156
+        },
+        {
+          "fileid": "S004883_P0007_T00",
+          "kind": "sample",
+          "frames": 121,
+          "clips": 53,
+          "train_s": 4.869633913040161,
+          "train_peak_alloc_gb": 18.18214702606201,
+          "train_peak_reserved_gb": 19.419921875,
+          "eval_s": 1.2954366207122803,
+          "eval_peak_alloc_gb": 2.8188552856445312
+        },
+        {
+          "fileid": "S002222_P0007_T00",
+          "kind": "sample",
+          "frames": 154,
+          "clips": 70,
+          "train_s": 6.914721250534058,
+          "train_peak_alloc_gb": 18.350133895874023,
+          "train_peak_reserved_gb": 19.419921875,
+          "eval_s": 1.185133695602417,
+          "eval_peak_alloc_gb": 3.0073280334472656
+        },
+        {
+          "fileid": "S001331_P0008_T00",
+          "kind": "sample",
+          "frames": 113,
+          "clips": 49,
+          "train_s": 5.058896780014038,
+          "train_peak_alloc_gb": 18.141307830810547,
+          "train_peak_reserved_gb": 19.419921875,
+          "eval_s": 0.8254094123840332,
+          "eval_peak_alloc_gb": 2.9099559783935547
+        },
+        {
+          "fileid": "S001994_P0000_T00",
+          "kind": "sample",
+          "frames": 118,
+          "clips": 52,
+          "train_s": 4.431318521499634,
+          "train_peak_alloc_gb": 18.307427406311035,
+          "train_peak_reserved_gb": 19.421875,
+          "eval_s": 1.6452510356903076,
+          "eval_peak_alloc_gb": 2.9415283203125
+        },
+        {
+          "fileid": "S000298_P0000_T00",
+          "kind": "sample",
+          "frames": 129,
+          "clips": 57,
+          "train_s": 4.8237035274505615,
+          "train_peak_alloc_gb": 18.354923248291016,
+          "train_peak_reserved_gb": 19.421875,
+          "eval_s": 1.207050085067749,
+          "eval_peak_alloc_gb": 2.9981021881103516
+        },
+        {
+          "fileid": "S005006_P0006_T00",
+          "kind": "sample",
+          "frames": 107,
+          "clips": 46,
+          "train_s": 3.9944841861724854,
+          "train_peak_alloc_gb": 18.243925094604492,
+          "train_peak_reserved_gb": 19.421875,
+          "eval_s": 1.0102732181549072,
+          "eval_peak_alloc_gb": 2.8755722045898438
+        },
+        {
+          "fileid": "S005940_P0000_T00",
+          "kind": "sample",
+          "frames": 46,
+          "clips": 16,
+          "train_s": 2.3737640380859375,
+          "train_peak_alloc_gb": 17.93876314163208,
+          "train_peak_reserved_gb": 19.421875,
+          "eval_s": 0.3761868476867676,
+          "eval_peak_alloc_gb": 2.537191390991211
+        },
+        {
+          "fileid": "S006812_P0007_T00",
+          "kind": "sample",
+          "frames": 192,
+          "clips": 89,
+          "train_s": 7.633457183837891,
+          "train_peak_alloc_gb": 18.679530143737793,
+          "train_peak_reserved_gb": 20.283203125,
+          "eval_s": 2.507955312728882,
+          "eval_peak_alloc_gb": 3.3579254150390625
+        },
+        {
+          "fileid": "S000506_P0004_T00",
+          "kind": "sample",
+          "frames": 86,
+          "clips": 36,
+          "train_s": 3.1670448780059814,
+          "train_peak_alloc_gb": 18.14712142944336,
+          "train_peak_reserved_gb": 20.283203125,
+          "eval_s": 0.7199664115905762,
+          "eval_peak_alloc_gb": 2.7630271911621094
+        },
+        {
+          "fileid": "S005786_P0009_T00",
+          "kind": "longest",
+          "frames": 493,
+          "clips": 239,
+          "train_s": 21.271551370620728,
+          "train_peak_alloc_gb": 20.195987701416016,
+          "train_peak_reserved_gb": 22.4296875,
+          "eval_s": 6.526282548904419,
+          "eval_peak_alloc_gb": 5.040279388427734
+        }
+      ],
+      "summary": {
+        "mean_frames": 114.36363636363636,
+        "mean_train_s": 4.5853423422033135,
+        "mean_eval_s": 1.1797162836248225,
+        "train_s_per_clip": 0.09170684684406627,
+        "eval_s_per_clip": 0.02359432567249645,
+        "peak_alloc_gb": 20.195987701416016,
+        "peak_reserved_gb": 22.4296875,
+        "param_counts": {
+          "lora": 436992,
+          "fc": 591360,
+          "head": 17010688,
+          "frozen": 50783424,
+          "total": 68822464,
+          "unused": 4269545,
+          "trainable": 18039040
+        }
+      }
+    }
+  },
+  "shared_gpu": true
+}

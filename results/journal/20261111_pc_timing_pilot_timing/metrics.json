@@ -1,0 +1,54 @@
+{
+  "kind": "pc_timing_pilot",
+  "date": "20261111",
+  "frame_requirements": {
+    "list": "data/subsets/kinetics_pA_usable-how2sign-duration_seed0.tsv",
+    "clips": 20163,
+    "frames": 5310907,
+    "reachable_frames": 5253749,
+    "skippable_fraction": 0.01076,
+    "fixed_grid_t0_needed_fraction": 0.2725,
+    "fps_counts": {
+      "30": 13922,
+      "25": 2679,
+      "24": 1317,
+      "15": 953,
+      "29": 278,
+      "10": 147,
+      "20": 132,
+      "12": 79
+    }
+  },
+  "timing": {
+    "clips": 64,
+    "frames": 17302,
+    "video_seconds": 601.3,
+    "seconds": {
+      "decode": 14.4,
+      "pose": 1331.9,
+      "total": 1362.9
+    },
+    "frames_per_s_end_to_end": 12.7,
+    "frames_per_s_pose_only": 12.99,
+    "max_gpu_mem_gb": 14.38,
+    "projected_gpu_hours": {
+      "frames": 5310907.0,
+      "stride_1_end_to_end": 116.2
+    },
+    "other_gpu0_pids": [
+      862765,
+      868953,
+      1398047,
+      1698536
+    ],
+    "shared_gpu": true,
+    "note": "reportable only if shared_gpu is false (project rule)"
+  },
+  "pass_rate": {
+    "clips": 0,
+    "passed": 0,
+    "rate": 0.0,
+    "pool_clips": 52196,
+    "needed_rate_for_53.7h_if_10s_clips": 0.37
+  }
+}

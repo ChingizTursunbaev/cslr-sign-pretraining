@@ -1,0 +1,15 @@
+{
+  "corpus": "kinetics",
+  "seed": 0,
+  "clips_seen": 25792,
+  "steps": 806,
+  "budget_clips": 30000,
+  "stopped_early": true,
+  "wall_min": 30.082580351829527,
+  "clips_per_s_overall": 14.28955434138892,
+  "first_logged_loss": 0.5376562476158142,
+  "last_logged_loss": 0.2982434928417206,
+  "git_commit": "ed57750e3a7866bfc4935342493f107ecc01ca02",
+  "shared_gpu": true,
+  "checkpoint_dir": "checkpoints/partC/20261018_pilot_pretrain_kinetics_r2_s0"
+}

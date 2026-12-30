@@ -1,0 +1,39 @@
+{
+  "corpus": "how2sign",
+  "windows": 2000,
+  "sampling": "default_rng(0), 2,000 clips without replacement, frame_indices with the same rng",
+  "coverage_conf05": {
+    "rh_kpt": 0.17740029761904766,
+    "lh_kpt": 0.24601190476190476,
+    "rh_ang": 0.3190125,
+    "lh_ang": 0.40212232142857146,
+    "rh_dist": 0.26974261363636365,
+    "lh_dist": 0.34232613636363635,
+    "body_dist": 0.26845501893939394,
+    "act": 0.6275,
+    "body_kpt": 0.6053893442622951,
+    "body_ang": 0.7700716911764706
+  },
+  "coverage_conf03": {
+    "rh_kpt": 0.4769300595238095,
+    "lh_kpt": 0.5686994047619048,
+    "rh_ang": 0.5453794642857143,
+    "lh_ang": 0.6204026785714285,
+    "rh_dist": 0.48853352272727274,
+    "lh_dist": 0.5639329545454546,
+    "body_dist": 0.494768584280303,
+    "act": 0.855,
+    "body_kpt": 0.7397792008196722,
+    "body_ang": 0.8651966911764705
+  },
+  "per_frame": {
+    "shoulders": 0.98878125,
+    "rhand": 0.50934375,
+    "lhand": 0.6054375,
+    "anyhand": 0.76059375,
+    "rule": 0.75190625,
+    "body_masked": 0.13934868421052632,
+    "rhand_masked": 0.5477321428571429,
+    "lhand_masked": 0.4724404761904762
+  }
+}

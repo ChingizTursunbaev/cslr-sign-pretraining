@@ -1,0 +1,10 @@
+# Part C feature extraction (written by loop/run_extraction_partC.sh)
+dataset: csl
+checkpoint: checkpoints/partC/20261022_pretrain_pD_how2sign_regmean_3M_s0/clips_3000000.pth
+extractor: scripts/extract_ckpt_features.py (scripts/extract_signrep_features.py, kinetics backbone path, latent)
+frame_root: data/CSL-Daily_256x256px
+cache: data/partC_pD_3M_csl
+window: 16
+stride: 1
+limit: 0
+shards: 2

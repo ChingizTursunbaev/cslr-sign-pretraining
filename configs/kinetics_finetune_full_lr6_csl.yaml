@@ -1,0 +1,50 @@
+# SignRep DEEPER FINE-TUNING: Hiera last-3-blocks + head, grad-checkpointing to fit A100-40GB.
+feeder: dataset.dataloader_video.BaseFeeder
+phase: train
+dataset: CSL-Daily-srft
+num_epoch: 15
+work_dir: ./work_dir/signrep_finetune/
+batch_size: 1
+random_seed: 0
+test_batch_size: 1
+num_worker: 2
+device: 0
+log_interval: 10000
+eval_interval: 1
+save_interval: 1
+evaluate_tool: sclite
+loss_weights:
+  SeqCTC: 1.0
+  ConvCTC: 1.0
+  Dist: 25.0
+optimizer_args:
+  optimizer: Adam
+  base_lr: 0.000005
+  gamma: 0.5
+  step: [9, 13]
+  learning_ratio: 1
+  weight_decay: 0.0001
+  start_epoch: 0
+  nesterov: False
+feeder_args:
+  mode: 'train'
+  datatype: 'video'
+  num_gloss: -1
+  drop_ratio: 1.0
+  frame_interval: 1
+  image_scale: 1.0
+  input_size: 224
+  temporal_rescale: False
+model: slr_network.SLRModel
+decode_mode: beam
+model_args:
+  num_classes: 2001
+  c2d_type: signrep_ft
+  signrep_ft_init: kinetics
+  signrep_stride: 2
+  signrep_trainable_blocks: 99
+  encoder_grad_ckpt: True
+  conv_type: 0
+  use_bn: 1
+  share_classifier: True
+  weight_norm: True

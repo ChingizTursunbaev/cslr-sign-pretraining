@@ -1,0 +1,39 @@
+{
+  "what": "CSL-Daily dev latent features (first 250 window rows mean-pooled per clip, as the probe reads them)",
+  "P-D 500k": {
+    "cache": "data/partC_probe/20261021_probe_pD_pilot_500k/dev",
+    "clips": 1077,
+    "across_clip_std_median": 0.19637612377709174,
+    "within_clip_window_std_mean": 1.1793323755264282,
+    "effective_rank": 73.48469393554862,
+    "top_pc_share": 0.19208254786495088,
+    "mean_clip_cosine": 0.8550524178276785
+  },
+  "P-B 500k": {
+    "cache": "data/partC_probe/20261021_probe_pB_500k/dev",
+    "clips": 1077,
+    "across_clip_std_median": 0.13933536912239397,
+    "within_clip_window_std_mean": 0.10761836916208267,
+    "effective_rank": 21.826242671745167,
+    "top_pc_share": 0.2272727261721911,
+    "mean_clip_cosine": 0.956281430394154
+  },
+  "start (Kinetics-MAE)": {
+    "cache": "data/kinetics_latent_features/dev",
+    "clips": 1077,
+    "across_clip_std_median": 0.07126638020471276,
+    "within_clip_window_std_mean": 0.058750614523887634,
+    "effective_rank": 19.893904325468956,
+    "top_pc_share": 0.230806520786241,
+    "mean_clip_cosine": 0.9741967933259548
+  },
+  "SignRep latent": {
+    "cache": "data/partC_probe/anchor_signrep_latent/dev",
+    "clips": 1077,
+    "across_clip_std_median": 0.9143248411232223,
+    "within_clip_window_std_mean": 2.0909626483917236,
+    "effective_rank": 63.725987751953106,
+    "top_pc_share": 0.08544032103128893,
+    "mean_clip_cosine": 0.3899035679205966
+  }
+}

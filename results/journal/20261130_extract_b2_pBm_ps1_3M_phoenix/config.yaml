@@ -1,0 +1,12 @@
+# B2 readout extraction (written by loop/run_extraction_readouts.sh)
+dataset: phoenix
+checkpoint: checkpoints/partC/20261130_pretrain_pBm_how2sign_pixelm_3M_s1/clips_3000000.pth
+extractor: scripts/extract_ckpt_readouts.py (scripts/extract_signrep_features.py, kinetics backbone path; latent + grid2x2 + stage3)
+frame_root: CorrNet/dataset/phoenix2014/features/fullFrame-256x256px
+cache: data/partC_b2_pBm_ps1_3M_phoenix
+cache_grid2x2: data/partC_b2_pBm_ps1_3M_phoenix_grid2x2
+cache_stage3: data/partC_b2_pBm_ps1_3M_phoenix_stage3
+window: 16
+stride: 1
+limit: 0
+shards: 2

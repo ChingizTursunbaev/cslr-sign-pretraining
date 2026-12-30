@@ -1,0 +1,50 @@
+# E9 SignRep 3-block fine-tuning WITH temporal rescaling, PHOENIX-2014 10% labels, seed 1 (docs/E9_phoenix_ft_rescale_spec.md; written by scripts/make_e9_configs.py from the E7 config; run with loop/run_ft_experiment.sh)
+feeder: dataset.dataloader_video.BaseFeeder
+phase: train
+dataset: phoenix2014-p10
+num_epoch: 30
+work_dir: ./work_dir/e9_signrep_ft3_rescale_p10_phoenix_s1/
+batch_size: 1
+random_seed: 1
+test_batch_size: 1
+num_worker: 2
+device: 0
+log_interval: 10000
+eval_interval: 1
+save_interval: 1
+evaluate_tool: sclite
+loss_weights:
+  SeqCTC: 1.0
+  ConvCTC: 1.0
+  Dist: 25.0
+optimizer_args:
+  optimizer: Adam
+  base_lr: 0.00005
+  gamma: 0.5
+  step: [18, 26]
+  learning_ratio: 1
+  weight_decay: 0.0001
+  start_epoch: 0
+  nesterov: False
+feeder_args:
+  mode: 'train'
+  datatype: 'video'
+  num_gloss: -1
+  drop_ratio: 1.0
+  frame_interval: 1
+  image_scale: 1.0
+  input_size: 224
+  temporal_rescale: True
+model: ft_slr.SignRepFTSLRModel
+decode_mode: beam
+model_args:
+  num_classes: 1296
+  c2d_type: signrep_ft
+  signrep_ft_init: signrep
+  signrep_stride: 2
+  signrep_trainable_blocks: 3
+  encoder_grad_ckpt: True
+  conv_type: 0
+  use_bn: 1
+  share_classifier: True
+  weight_norm: True

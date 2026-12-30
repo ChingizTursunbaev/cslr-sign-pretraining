@@ -1,0 +1,51 @@
+# E5d convergence check (human decision 2026-10-22): E5b ResNet18 e2e, PHOENIX-2014 25% labels, seed 1, 60 epochs
+# instead of 40 (its 40-epoch best was the last epoch, 39). = configs/journal/e5b_resnet18_e2e_p25_phoenix_s1.yaml with
+# ONLY num_epoch 40 -> 60 and work_dir changed (CorrNet PHOENIX recipe otherwise unchanged, lr steps [20, 35] too).
+feeder: dataset.dataloader_video.BaseFeeder
+phase: train
+dataset: phoenix2014-p25
+num_epoch: 60
+work_dir: /path/to/repo/results/journal/20261022_e5d_resnet18_e2e_p25_phoenix_60ep_s1/work_dir/
+batch_size: 2
+random_seed: 1
+test_batch_size: 2
+num_worker: 10
+device: 0
+log_interval: 10000
+eval_interval: 1
+save_interval: 5
+evaluate_tool: sclite
+loss_weights:
+  SeqCTC: 1.0
+  ConvCTC: 1.0
+  Dist: 25.0
+
+optimizer_args:
+  optimizer: Adam
+  base_lr: 0.0001
+  gamma: 0.2
+  step: [ 20, 35]
+  learning_ratio: 1
+  weight_decay: 0.0001
+  start_epoch: 0
+  nesterov: False
+
+feeder_args:
+  mode: 'train'
+  datatype: 'video'
+  num_gloss: -1
+  drop_ratio: 1.0
+  frame_interval: 1
+  image_scale: 1.0
+  input_size: 224
+  temporal_rescale: True
+
+model: slr_network.SLRModel
+decode_mode: beam
+model_args:
+  num_classes: 1296
+  c2d_type: resnet18
+  conv_type: 2
+  use_bn: 1
+  share_classifier: True
+  weight_norm: True

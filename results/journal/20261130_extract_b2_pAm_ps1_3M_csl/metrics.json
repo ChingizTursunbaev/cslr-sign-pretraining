@@ -1,0 +1,52 @@
+{
+  "exp": "extract_b2_pAm_ps1_3M_csl",
+  "kind": "feature_extraction",
+  "date": "20261130",
+  "item": "B2 pAm seed 1 csl",
+  "dataset": "CSL-Daily",
+  "checkpoint": "checkpoints/partC/20261130_pretrain_pAm_kinetics_pixelm_3M_s1/clips_3000000.pth",
+  "checkpoint_md5": "ea4557d89d99e3c1405dd4267ef8669f",
+  "feature_key": "latent",
+  "cache": "data/partC_b2_pAm_ps1_3M_csl",
+  "split_counts": {
+    "train": 18401,
+    "dev": 1077,
+    "test": 1176
+  },
+  "expected_counts": {
+    "train": 18401,
+    "dev": 1077,
+    "test": 1176
+  },
+  "feature_dim": 768,
+  "window": 16,
+  "stride": 1,
+  "verified": "file set == index, shape (max(num_frames,16)-15, 768), finite, labels == gloss ids",
+  "limit": null,
+  "shards": 2,
+  "test": false,
+  "shared_gpu": true,
+  "gate_shared_gpu": "true",
+  "other_gpu_pids_seen": [
+    374345,
+    374576,
+    374686,
+    481696,
+    481697,
+    1236299,
+    1236300,
+    1888023,
+    1888024,
+    2650794,
+    2741990,
+    2741991,
+    3076183,
+    3076184,
+    3288714,
+    3288715
+  ],
+  "wall_hours": 33.299,
+  "gpu_hours": null,
+  "git_commit": "15583d7a0b76bcf8758c02db252daa5cef8c2bc9",
+  "git_dirty": true
+}

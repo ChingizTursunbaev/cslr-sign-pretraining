@@ -1,0 +1,17 @@
+{
+  "setting": "ResNet18 end-to-end, CSL-Daily 10% labels (published, camera-ready)",
+  "dev_wer": {
+    "0": 57.9,
+    "1": 58.5,
+    "2": 57.7
+  },
+  "mean": 58.0333,
+  "sample_std": 0.4163,
+  "camera_ready": {
+    "mean": 58.0,
+    "sample_std": 0.42
+  },
+  "match": true,
+  "source": "transcribed by the human on 2026-11-30 from the original run records (host not stated)",
+  "purpose": "prereg/b2_matched_settings.md 0.2.1.2 (a); recorded before any Block E WER was read"
+}

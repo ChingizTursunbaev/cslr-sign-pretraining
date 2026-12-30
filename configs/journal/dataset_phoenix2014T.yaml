@@ -1,0 +1,50 @@
+# PHOENIX-2014T on LAB1 - dataset descriptor for STATUS items E3 and E4.
+# Prepared 2026-10-16, updated 2026-10-17 (frames moved from the NAS to an NVMe release copy;
+# 256x256 tree built in our workspace). Verified against the data, not assumed.
+#
+# Verified on this host (2026-10-17):
+#   release (read only) -> /path/to/PHOENIX-2014-T   (NVMe)
+#   features/fullFrame-210x260px      -> 7096 / 519 / 642 seq dirs, 827354 / 55775 / 64627 png,
+#                                        210x260 RGB, no empty seqs, no zero-byte files
+#   features/fullFrame-256x256px      -> NOT in the release; built by scripts/resize_phoenix2014T.py
+#                                        into our root below (cv2 INTER_LANCZOS4 = CorrNet's recipe,
+#                                        the same one that made the PHOENIX-2014 256x256 tree)
+#   annotations/manual                -> 4 corpus CSVs (train, train-complex, dev, test)
+#   evaluation/sign-recognition       -> official dev/test stm; same ids + glosses as
+#                                        CorrNet/preprocess/phoenix2014-T/*.stm (format differs only)
+#   CorrNet index files               -> CorrNet/preprocess/phoenix2014-T/{train,dev,test}_info.npy:
+#                                        7096 / 519 / 642 samples + a 'prefix' key, so the feeder's
+#                                        len - 1 drops nothing (effective = 7096 / 519 / 642);
+#                                        num_frames matches the release for all 8257 seqs
+#   gloss vocabulary                  -> 1115 (gloss_dict.npy) -> num_classes 1116
+
+dataset: phoenix2014-T
+corrnet_dataset_config: CorrNet/configs/phoenix2014-T.yaml   # dataset_root / dict_path / evaluation_prefix
+
+splits:
+  train: 7096
+  dev: 519
+  test: 642
+num_classes: 1116        # 1115 glosses + CTC blank
+
+paths:
+  release: /path/to/PHOENIX-2014-T                  # read only - never write inside it
+  root: /path/to/repo/data/PHOENIX-2014-T_256x256px # ours; CorrNet/dataset/phoenix2014-T -> here
+  frames_210x260: features/fullFrame-210x260px              # relative to root (symlink into the release)
+  frames_256x256: features/fullFrame-256x256px              # relative to root (ours)
+  annotations: annotations/manual                           # relative to root (symlink into the release)
+  dict_path: CorrNet/preprocess/phoenix2014-T/gloss_dict.npy
+  info_npy: CorrNet/preprocess/phoenix2014-T/{train,dev,test}_info.npy
+  groundtruth_stm: CorrNet/preprocess/phoenix2014-T/phoenix2014-T-groundtruth-{train,dev,test}.stm
+  keypoints_only: /path/to/Phoenix-2014T                   # keypoint pickles, no RGB frames
+  nas_copy_unused: /path/to/phoenix-2014-T.v3/PHOENIX-2014-T-release-v3/PHOENIX-2014-T
+
+# E3 outputs (scripts/extract_signrep_features.py --dataset phoenixT --mode {train,dev,test}):
+features:
+  signrep:         /path/to/repo/data/signrep_features_phoenixT          # --backbone signrep  --feature-key features
+  kinetics_latent: /path/to/repo/data/kinetics_latent_features_phoenixT  # --backbone kinetics --feature-key latent
+  kinetics_sup:    /path/to/repo/data/kinetics_sup_features_phoenixT     # --backbone k400_sup --feature-key latent
+
+# The 2026-10-16 blockers are resolved: frames are on NVMe, the 256x256 tree is built by our
+# script, extract_signrep_features.py has a phoenixT option, and all three encoder checkpoints
+# (signrep 0a0d6e15, kinetics_mae 50bd5631, k400_sup 566f4290) are in checkpoints/.

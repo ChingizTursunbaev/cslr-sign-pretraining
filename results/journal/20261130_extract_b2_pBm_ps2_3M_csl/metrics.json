@@ -1,0 +1,39 @@
+{
+  "exp": "extract_b2_pBm_ps2_3M_csl",
+  "kind": "feature_extraction",
+  "date": "20261130",
+  "item": "B2 pBm seed 2 csl",
+  "dataset": "CSL-Daily",
+  "checkpoint": "checkpoints/partC/20261130_pretrain_pBm_how2sign_pixelm_3M_s2/clips_3000000.pth",
+  "checkpoint_md5": "fa0c72753f25dfe54bc3d334aa6ec9ac",
+  "feature_key": "latent",
+  "cache": "data/partC_b2_pBm_ps2_3M_csl",
+  "split_counts": {
+    "train": 18401,
+    "dev": 1077,
+    "test": 1176
+  },
+  "expected_counts": {
+    "train": 18401,
+    "dev": 1077,
+    "test": 1176
+  },
+  "feature_dim": 768,
+  "window": 16,
+  "stride": 1,
+  "verified": "file set == index, shape (max(num_frames,16)-15, 768), finite, labels == gloss ids",
+  "limit": null,
+  "shards": 2,
+  "test": false,
+  "shared_gpu": true,
+  "gate_shared_gpu": "true",
+  "other_gpu_pids_seen": [
+    2934456,
+    2934457,
+    3481559
+  ],
+  "wall_hours": 24.909,
+  "gpu_hours": null,
+  "git_commit": "f98ccffa8d107075695d2090a8241d2d1f24dac8",
+  "git_dirty": true
+}

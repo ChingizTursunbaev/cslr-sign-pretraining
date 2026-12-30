@@ -1,0 +1,35 @@
+{
+  "exp": "probe_pA_3M",
+  "kind": "gloss_probe",
+  "date": "20261021",
+  "item": "P1c P-A 3M",
+  "checkpoint": "checkpoints/partC/20261019_pretrain_pA_kinetics_3M_s0/clips_3000000.pth",
+  "checkpoint_md5": "81d3f4c91026f74602e582706a1f16fb",
+  "checkpoint_clips_seen": 3000000,
+  "dev_feature_cache": "data/partC_probe/20261021_probe_pA_3M/dev",
+  "probe": {
+    "mode": "dev-cv",
+    "map": 0.03234716460345276,
+    "map_shuffled": 0.011973690178733655,
+    "prevalence_floor": 0.005267055754520934,
+    "glosses_evaluated": 1344,
+    "dev_clips": 1077,
+    "train_clips": null,
+    "ridge_lambda": 100.0,
+    "rows_per_clip_cap": 250,
+    "folds": 5
+  },
+  "map": 0.03234716460345276,
+  "map_shuffled": 0.011973690178733655,
+  "prevalence_floor": 0.005267055754520934,
+  "protocol": "dev-cv: paper Fig. 3a linear ridge (250 rows, mean-pool, standardize, lambda 100, gloss-presence macro-mAP), 5-fold CV on CSL-Daily dev; NOT comparable to the paper's 0.242/0.167",
+  "anchors_dev_cv": {
+    "SignRep (data/signrep_features)": 0.1355,
+    "Kinetics-MAE latent = start checkpoint (data/kinetics_latent_features)": 0.0325
+  },
+  "limit": null,
+  "test": false,
+  "extract_wall_hours": 1.469,
+  "gate_shared_gpu": "true",
+  "git_commit": "54f4cea222a94f7a68abe211a3fe31d71f382396"
+}

@@ -1,0 +1,22 @@
+{
+ "clips_timed": 42880,
+ "clips_per_s": 73.58363222070649,
+ "data_wait_frac_median": 0.33087336104190573,
+ "objective": "pixel",
+ "reg_norm": "sum",
+ "corpus": "how2sign",
+ "workers": 10,
+ "batch": 32,
+ "point": "pretrain_pixel_how2sign",
+ "kind": "pretrain",
+ "smoke": false,
+ "wall_s_job": 644.7785801887512,
+ "gpu": "NVIDIA A100 80GB PCIe",
+ "own_gpu_pids": [
+  "2858573"
+ ],
+ "other_gpu_pids": [],
+ "exclusive": true,
+ "host_cpu_idle_mean_pct": 74.74571428571429,
+ "commit": "ab959adff7f8680628a507e8055de87d11c9558e"
+}

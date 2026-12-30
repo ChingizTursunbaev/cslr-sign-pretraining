@@ -1,0 +1,34 @@
+{
+ "epochs_timed": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "epoch_s": [
+  56.0,
+  58.0,
+  57.0,
+  56.0,
+  58.0
+ ],
+ "epoch_s_mean": 57.0,
+ "train_s_mean": 29.4,
+ "dev_and_save_s_mean": 27.6,
+ "epoch0_s": 58.0,
+ "dataset": "CSL-Daily-p25",
+ "num_worker": 4,
+ "point": "frozen_signrep_p25",
+ "kind": "frozen",
+ "smoke": false,
+ "wall_s_job": 344.9790506362915,
+ "gpu": "NVIDIA A100 80GB PCIe",
+ "own_gpu_pids": [
+  "1432488"
+ ],
+ "other_gpu_pids": [],
+ "exclusive": true,
+ "host_cpu_idle_mean_pct": 94.41818181818182,
+ "commit": "ab959adff7f8680628a507e8055de87d11c9558e"
+}

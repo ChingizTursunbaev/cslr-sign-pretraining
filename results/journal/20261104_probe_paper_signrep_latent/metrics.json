@@ -1,0 +1,30 @@
+{
+  "kind": "gloss_probe_paper",
+  "dev_features": "data/partC_probe/anchor_signrep_latent/dev",
+  "train_features": "data/signrep_latent_features_probe12k/train",
+  "mode": "paper",
+  "map": 0.3085124537034321,
+  "map_shuffled": 0.010044664135889534,
+  "prevalence_floor": 0.005267055754520934,
+  "glosses_evaluated": 1344,
+  "dev_clips": 1077,
+  "train_clips": 12000,
+  "ridge_lambda": 100.0,
+  "rows_per_clip_cap": 250,
+  "folds": null,
+  "map_gloss_ci95": [
+    0.2913004858229918,
+    0.32481482881665646
+  ],
+  "map_gloss_se": 0.0085543816281593,
+  "bootstrap_reps": 1000,
+  "map_cv_repeats": null,
+  "map_cv_mean": null,
+  "map_cv_std": null,
+  "scores_file": "results/journal/20261104_probe_paper_signrep_latent/probe_scores.npz",
+  "published_fig3a_paper_protocol": {
+    "SignRep": 0.2421,
+    "Kinetics-MAE (= Part C start checkpoint)": 0.1666,
+    "source": "camera-ready Fig. 3a / mech_probe_nonlinear.py (L) linear ridge"
+  }
+}

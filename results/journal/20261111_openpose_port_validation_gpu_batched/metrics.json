@@ -1,0 +1,56 @@
+{
+  "kind": "openpose_port_validation",
+  "date": "20261111",
+  "outcome": "PASS",
+  "criteria": {
+    "i_mean_err_over_shoulder_width": {
+      "value": 0.009605488739907742,
+      "threshold": "< 0.02",
+      "pass": true,
+      "keypoints": 71049,
+      "frames_with_shipped_shoulders": 1968
+    },
+    "ii_hand_masked_fraction": {
+      "port": 0.5046904761904762,
+      "shipped": 0.5037261904761905,
+      "abs_diff_pp": 0.09642857142857508,
+      "threshold": "<= 3.0 pp",
+      "pass": true,
+      "port_right_left": [
+        0.5516428571428571,
+        0.4577380952380952
+      ],
+      "shipped_right_left": [
+        0.5448333333333333,
+        0.4626190476190476
+      ]
+    },
+    "iii_activity_agreement": {
+      "value": 1.0,
+      "threshold": ">= 0.95",
+      "pass": true,
+      "hand_windows_unmasked_in_both": 156,
+      "hand_windows_unmasked_in_one_only": 15
+    }
+  },
+  "info": {
+    "body_conf_mean_abs_diff": 0.01604538783431053,
+    "hand_conf_mean_abs_diff": 0.034226104617118835,
+    "frames_without_person_port": 0,
+    "frames_without_person_shipped": 0
+  },
+  "windows": 125,
+  "frames": 2000,
+  "conf_threshold": 0.5,
+  "sample": "125 windows x 16 frames from data/subsets/how2sign_pB_train_usable.tsv, rng [0, w], frame_indices",
+  "device": "cuda",
+  "seconds": 163.7,
+  "port_md5": "4ae500dd602fb3a0a01243a595868f06",
+  "weights_md5": {
+    "body": "78287b57cf85fa89c03f1393d368e5b7",
+    "hand": "a82cfc3fea7c62f159e11bd3674c1531",
+    "face": "e747180d728fa4e4418c465828384333"
+  },
+  "torch": "2.3.1+cu118",
+  "opencv": "4.7.0"
+}

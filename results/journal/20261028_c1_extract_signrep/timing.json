@@ -1,0 +1,25 @@
+{
+ "videos": 300,
+ "windows": 14791,
+ "frames": 19291,
+ "shards": 1,
+ "extractor": "signrep",
+ "windows_per_s_wall": 39.17218165452964,
+ "windows_per_s_busy": 39.18556367360353,
+ "load_frac": 0.038682828960843185,
+ "forward_frac": 0.9590121670659669,
+ "wall_s": 377.58938550949097,
+ "wall_s_incl_model_load": 379.75169825553894,
+ "point": "extract_signrep",
+ "kind": "extract",
+ "smoke": false,
+ "wall_s_job": 381.14398074150085,
+ "gpu": "NVIDIA A100 80GB PCIe",
+ "own_gpu_pids": [
+  "2078956"
+ ],
+ "other_gpu_pids": [],
+ "exclusive": true,
+ "host_cpu_idle_mean_pct": 93.44916666666667,
+ "commit": "ab959adff7f8680628a507e8055de87d11c9558e"
+}

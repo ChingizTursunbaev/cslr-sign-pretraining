@@ -1,0 +1,162 @@
+{
+  "created": "2026-12-02T19:39:42",
+  "commit": "742d932a8b8c2afd5f35a6b8ac9b2f9ddd6e30ba",
+  "clips": 26051,
+  "raw_sizes": {
+    "1280x720": 26003,
+    "1920x1080": 48
+  },
+  "rule": {
+    "points": "0-5, 8-18, 19-60 (hips excluded)",
+    "conf": 0.5,
+    "extent": "union over all frames",
+    "margin": "0.25 x median shoulder width",
+    "exceed": "shift inside; if side > frame dimension: pad black",
+    "fallback": "both shoulders valid in < 10% of frames -> corpus-median box",
+    "corpus_median_box_rel": [
+      0.53828125,
+      0.5763888888888888,
+      0.7083333333333334
+    ]
+  },
+  "check1_hand_keypoints": {
+    "valid": 100262759,
+    "outside_box": 390740,
+    "share": 0.003897159861718946
+  },
+  "check2_padded": {
+    "clips": 130,
+    "share": 0.004990211508195463,
+    "max_pad_fraction_of_side": 0.2750439367311072,
+    "median_pad_fraction_of_side": 0.06612395279153672
+  },
+  "side_over_frame_height": {
+    "median": 0.7083333333333334,
+    "p10": 0.625,
+    "p90": 0.8111111111111111,
+    "max": 1.8194444444444444
+  },
+  "check3_fallback": {
+    "clips": 1
+  },
+  "check4_mask_unit_overlap": {
+    "uncropped": {
+      "mean": 0.36428443877551026,
+      "median": 0.3596938775510204,
+      "p10": 0.28316326530612246,
+      "p90": 0.4390306122448983
+    },
+    "cropped": {
+      "mean": 0.8141262755102041,
+      "median": 0.8392857142857143,
+      "p10": 0.6658163265306123,
+      "p90": 0.9642857142857143
+    }
+  },
+  "check4_threshold": 0.7,
+  "check4_pass": true,
+  "check5_rrc_hands_cut": {
+    "uncropped": {
+      "hands": 656788,
+      "hands_cut": 12427,
+      "hands_cut_share": 0.018920869443412487
+    },
+    "cropped": {
+      "hands": 655837,
+      "hands_cut": 36040,
+      "hands_cut_share": 0.054952678790614135
+    }
+  },
+  "check6_rendered": [
+    {
+      "name": "0CecLZXqzZ4_5-8-rgb_front.mp4",
+      "w": 256,
+      "h": 256,
+      "frames": 218,
+      "decoded": 218,
+      "src_frames": 218,
+      "frames_ok": true,
+      "vf": "crop=542:542:393:176,scale=256:256:flags=lanczos",
+      "box": [
+        393,
+        176,
+        542
+      ],
+      "pad": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fallback": false
+    },
+    {
+      "name": "0qYzADqK-Z4_9-8-rgb_front.mp4",
+      "w": 256,
+      "h": 256,
+      "frames": 287,
+      "decoded": 287,
+      "src_frames": 287,
+      "frames_ok": true,
+      "vf": "crop=526:526:372:186,scale=256:256:flags=lanczos",
+      "box": [
+        372,
+        186,
+        526
+      ],
+      "pad": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fallback": false
+    },
+    {
+      "name": "1d5AvOuQAUQ_12-8-rgb_front.mp4",
+      "w": 256,
+      "h": 256,
+      "frames": 215,
+      "decoded": 215,
+      "src_frames": 215,
+      "frames_ok": true,
+      "vf": "crop=552:552:358:168,scale=256:256:flags=lanczos",
+      "box": [
+        358,
+        168,
+        552
+      ],
+      "pad": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fallback": false
+    },
+    {
+      "name": "D_w6T4nO-KA_4-8-rgb_front.mp4",
+      "w": 256,
+      "h": 256,
+      "frames": 168,
+      "decoded": 168,
+      "src_frames": 168,
+      "frames_ok": true,
+      "vf": "crop=466:466:436:175,scale=256:256:flags=lanczos",
+      "box": [
+        436,
+        175,
+        466
+      ],
+      "pad": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fallback": false
+    }
+  ],
+  "windows": 2000,
+  "runtime_s": 143.7
+}

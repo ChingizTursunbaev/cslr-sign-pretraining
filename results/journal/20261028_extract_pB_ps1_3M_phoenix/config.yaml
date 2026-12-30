@@ -1,0 +1,10 @@
+# Part C feature extraction (written by loop/run_extraction_partC.sh)
+dataset: phoenix
+checkpoint: checkpoints/partC/20261023_pretrain_pB_how2sign_3M_s1/clips_3000000.pth
+extractor: scripts/extract_ckpt_features.py (scripts/extract_signrep_features.py, kinetics backbone path, latent)
+frame_root: CorrNet/dataset/phoenix2014/features/fullFrame-256x256px
+cache: data/partC_pB_ps1_3M_phoenix
+window: 16
+stride: 1
+limit: 0
+shards: 2

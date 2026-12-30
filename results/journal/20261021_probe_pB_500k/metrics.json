@@ -1,0 +1,64 @@
+{
+  "exp": "probe_pB_500k",
+  "kind": "gloss_probe",
+  "date": "20261021",
+  "item": "P-B 500k (for P-D pilot comparison)",
+  "checkpoint": "checkpoints/partC/20261020_pretrain_pB_how2sign_3M_s0/clips_500000.pth",
+  "checkpoint_md5": "17e736b591e76ac384fef0112e1fc8e7",
+  "checkpoint_clips_seen": 500000,
+  "dev_feature_cache": "data/partC_probe/20261021_probe_pB_500k/dev",
+  "probe": {
+    "mode": "dev-cv",
+    "map": 0.031893055441735034,
+    "map_shuffled": 0.01151517266592022,
+    "prevalence_floor": 0.005267055754520934,
+    "glosses_evaluated": 1344,
+    "dev_clips": 1077,
+    "train_clips": null,
+    "ridge_lambda": 100.0,
+    "rows_per_clip_cap": 250,
+    "folds": 5,
+    "map_gloss_ci95": [
+      0.027989211622778426,
+      0.036055693292488304
+    ],
+    "map_gloss_se": 0.0020370485139827627,
+    "bootstrap_reps": 1000,
+    "map_cv_repeats": [
+      0.03190016045752512,
+      0.03066826358580525,
+      0.030316081920057532,
+      0.030338932568757252,
+      0.029976078083411798,
+      0.02940230069085372,
+      0.030502005474654547,
+      0.030805486786816827,
+      0.030305921988334712,
+      0.03066603036419399
+    ],
+    "map_cv_mean": 0.030488126192041075,
+    "map_cv_std": 0.0006398886316977069,
+    "scores_file": "results/journal/20261021_probe_pB_500k/probe_scores.npz"
+  },
+  "map": 0.031893055441735034,
+  "map_shuffled": 0.01151517266592022,
+  "prevalence_floor": 0.005267055754520934,
+  "map_cv_mean": 0.030488126192041075,
+  "map_cv_std": 0.0006398886316977069,
+  "map_gloss_ci95": [
+    0.027989211622778426,
+    0.036055693292488304
+  ],
+  "map_gloss_se": 0.0020370485139827627,
+  "scores_file": "results/journal/20261021_probe_pB_500k/probe_scores.npz",
+  "protocol": "dev-cv: paper Fig. 3a linear ridge (250 rows, mean-pool, standardize, lambda 100, gloss-presence macro-mAP), 5-fold CV on CSL-Daily dev; NOT comparable to the paper's 0.242/0.167",
+  "anchors_dev_cv": {
+    "SignRep (data/signrep_features)": 0.1355,
+    "Kinetics-MAE latent = start checkpoint (data/kinetics_latent_features)": 0.0325
+  },
+  "limit": null,
+  "test": false,
+  "extract_wall_hours": 2.243,
+  "gate_shared_gpu": "true",
+  "git_commit": "29b9d5ba149d4cfad3f122c35c86b2818039c280"
+}

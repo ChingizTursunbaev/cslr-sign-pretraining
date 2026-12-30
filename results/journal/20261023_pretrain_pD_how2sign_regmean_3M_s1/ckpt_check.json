@@ -1,0 +1,1 @@
+{"checkpoint": "/path/to/repo/checkpoints/partC/20261023_pretrain_pD_how2sign_regmean_3M_s1/last.pth", "backbone_tensors": 298, "missing": 0, "differ": 0, "latent_shape": [1, 768], "latent_finite": true, "loadable": true}

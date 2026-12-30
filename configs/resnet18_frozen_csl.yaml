@@ -1,0 +1,51 @@
+# ResNet18 (ImageNet, frozen, generic-image SUPERVISED) frozen arm: CTC head on cached ResNet18
+# features. Purpose = produce a decoded dev CTM for the gloss-recall mechanism metric, completing the
+# 4th encoder's recall row. Mirrors dinov2_frozen_csl.yaml; feature source is 512-d ResNet18 features.
+feeder: dataset.dataloader_video.BaseFeeder
+phase: train
+dataset: CSL-Daily
+num_epoch: 40
+work_dir: ./work_dir/resnet18_frozen/
+batch_size: 8
+random_seed: 0
+test_batch_size: 8
+num_worker: 4
+device: 0
+log_interval: 10000
+eval_interval: 1
+save_interval: 1
+evaluate_tool: sclite
+loss_weights:
+  SeqCTC: 1.0
+  ConvCTC: 1.0
+  Dist: 25.0
+
+optimizer_args:
+  optimizer: Adam
+  base_lr: 0.0001
+  gamma: 0.5
+  step: [ 20, 35]
+  learning_ratio: 1
+  weight_decay: 0.0001
+  start_epoch: 0
+  nesterov: False
+
+feeder_args:
+  mode: 'train'
+  datatype: 'feature'
+  num_gloss: -1
+  drop_ratio: 1.0
+  frame_interval: 1
+  image_scale: 1.0
+  input_size: 224
+  feature_root: /path/to/repo/data/resnet18_features
+model: slr_network.SLRModel
+decode_mode: beam
+model_args:
+  num_classes: 2001
+  c2d_type: none
+  feature_dim: 512
+  conv_type: 0
+  use_bn: 1
+  share_classifier: True
+  weight_norm: True

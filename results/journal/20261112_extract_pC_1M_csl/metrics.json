@@ -1,0 +1,48 @@
+{
+  "exp": "extract_pC_1M_csl",
+  "kind": "feature_extraction",
+  "date": "20261112",
+  "item": "P8 section 9 pC seed 0 1M csl",
+  "dataset": "CSL-Daily",
+  "checkpoint": "checkpoints/partC/20261112_pretrain_pC_kinetics_handvisible_regmean_3M_s0/clips_1000000.pth",
+  "checkpoint_md5": "d9d23f19cf0d5afc84282d51f808c9e5",
+  "feature_key": "latent",
+  "cache": "data/partC_pC_1M_csl",
+  "split_counts": {
+    "train": 18401,
+    "dev": 1077,
+    "test": 1176
+  },
+  "expected_counts": {
+    "train": 18401,
+    "dev": 1077,
+    "test": 1176
+  },
+  "feature_dim": 768,
+  "window": 16,
+  "stride": 1,
+  "verified": "file set == index, shape (max(num_frames,16)-15, 768), finite, labels == gloss ids",
+  "limit": null,
+  "shards": 2,
+  "test": false,
+  "shared_gpu": true,
+  "gate_shared_gpu": "true",
+  "other_gpu_pids_seen": [
+    709906,
+    751691,
+    1139889,
+    1520943,
+    1522727,
+    1522874,
+    1718247,
+    1803513,
+    1803514,
+    2615341,
+    2615342,
+    2711277
+  ],
+  "wall_hours": 36.117,
+  "gpu_hours": null,
+  "git_commit": "be15db1f545d58c500241ae5e49a5ab97fb970f4",
+  "git_dirty": true
+}

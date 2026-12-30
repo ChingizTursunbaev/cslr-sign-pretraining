@@ -1,0 +1,15 @@
+{
+  "corpus": "kinetics",
+  "seed": 0,
+  "clips_seen": 3000000,
+  "steps": 93750,
+  "budget_clips": 3000000,
+  "stopped_early": false,
+  "wall_min": 1259.928295036157,
+  "clips_per_s_overall": 39.684798092866956,
+  "first_logged_loss": 0.5627767443656921,
+  "last_logged_loss": 0.3052615523338318,
+  "git_commit": "d2c907632cc8b7f90ad29e3144c9f3077ffbe4a8",
+  "shared_gpu": true,
+  "checkpoint_dir": "checkpoints/partC/20261019_pretrain_pA_kinetics_3M_s0"
+}

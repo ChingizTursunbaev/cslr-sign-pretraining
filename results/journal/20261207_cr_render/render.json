@@ -1,0 +1,24 @@
+{
+  "created": "2026-12-07T21:40:23",
+  "commit": "4ab143377aa78ac46d26a59d6f96dc6f24856e95",
+  "dirty": true,
+  "script_sha256": "2e7ea035db978cdf31ba770142ecb9aaf1674091677c88887bf48a5e665c831e",
+  "registered_boxes": "results/journal/20261203_cr_crop_checks_final/boxes.tsv",
+  "registered_boxes_sha256": "83e5552daf084e2d544d86d2f671b30124e6d0bb103cce30f4424173464614c7",
+  "boxes_identical_to_registered": true,
+  "corpus_median_box_rel": [
+    0.53828125,
+    0.5763888888888888,
+    0.7083333333333334
+  ],
+  "out_root": "data/how2sign/How2Sign/sentence_level/train/rgb_front_crop256",
+  "clips_requested": 26051,
+  "rendered_now": 26051,
+  "already_present": 0,
+  "ok": 26051,
+  "not_ok": [],
+  "complete": true,
+  "procs": 12,
+  "runtime_s": 1790.1,
+  "mean_s_per_rendered_clip": 0.81
+}

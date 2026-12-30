@@ -1,0 +1,73 @@
+{
+  "exp": "extract_b2_pD_ps2_3M_phoenix",
+  "kind": "feature_extraction",
+  "date": "20261130",
+  "item": "B2 pD seed 2 phoenix + readouts",
+  "dataset": "phoenix2014",
+  "checkpoint": "checkpoints/partC/20261130_pretrain_pD_how2sign_regmean_3M_s2/clips_3000000.pth",
+  "checkpoint_md5": "31467e62c41a3b927345a4508d8e49ec",
+  "feature_key": "latent",
+  "cache": "data/partC_b2_pD_ps2_3M_phoenix",
+  "split_counts": {
+    "latent": {
+      "train": 5671,
+      "dev": 540,
+      "test": 629
+    },
+    "grid2x2": {
+      "train": 5671,
+      "dev": 540,
+      "test": 629
+    },
+    "stage3": {
+      "train": 5671,
+      "dev": 540,
+      "test": 629
+    }
+  },
+  "expected_counts": {
+    "latent": {
+      "train": 5671,
+      "dev": 540,
+      "test": 629
+    },
+    "grid2x2": {
+      "train": 5671,
+      "dev": 540,
+      "test": 629
+    },
+    "stage3": {
+      "train": 5671,
+      "dev": 540,
+      "test": 629
+    }
+  },
+  "feature_dim": 768,
+  "window": 16,
+  "stride": 1,
+  "readout_caches": {
+    "latent": "data/partC_b2_pD_ps2_3M_phoenix",
+    "grid2x2": "data/partC_b2_pD_ps2_3M_phoenix_grid2x2",
+    "stage3": "data/partC_b2_pD_ps2_3M_phoenix_stage3"
+  },
+  "readout_dims": {
+    "latent": 768,
+    "grid2x2": 3072,
+    "stage3": 384
+  },
+  "verified": "per cache: file set == index, shape (max(num_frames,16)-15, dim), finite, labels == gloss ids",
+  "limit": null,
+  "shards": 2,
+  "test": false,
+  "shared_gpu": true,
+  "gate_shared_gpu": "true",
+  "other_gpu_pids_seen": [
+    1108980,
+    1108981,
+    2650794
+  ],
+  "wall_hours": 15.024,
+  "gpu_hours": null,
+  "git_commit": "6165540fe7b7962a3286745c15a5ffac10fefce8",
+  "git_dirty": true
+}

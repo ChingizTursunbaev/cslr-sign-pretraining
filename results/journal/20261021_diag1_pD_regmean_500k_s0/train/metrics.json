@@ -1,0 +1,23 @@
+{
+  "corpus": "how2sign",
+  "objective": "signrep",
+  "signrep_off": [],
+  "mask_ratio": 0.8,
+  "frames": "time",
+  "layer_decay": null,
+  "grad_clip": 0.0,
+  "reg_norm": "mean",
+  "seed": 0,
+  "clips_seen": 500000,
+  "steps": 15625,
+  "budget_clips": 500000,
+  "stopped_early": false,
+  "wall_min": 277.42089444001516,
+  "clips_per_s_overall": 30.038592983972926,
+  "max_gpu_mem_gb": 6.96,
+  "first_logged_loss": 10.699121475219727,
+  "last_logged_loss": 2.323842763900757,
+  "git_commit": "e3467aa345bc4ee7c9b33987a3dd6877e5e20077",
+  "shared_gpu": true,
+  "checkpoint_dir": "checkpoints/partC/20261021_diag1_pD_regmean_500k_s0"
+}

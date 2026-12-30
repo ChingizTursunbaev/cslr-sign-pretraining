@@ -1,0 +1,23 @@
+{
+  "corpus": "kinetics",
+  "objective": "pixel",
+  "signrep_off": [],
+  "mask_ratio": 0.9,
+  "frames": "time",
+  "layer_decay": null,
+  "grad_clip": 0.0,
+  "reg_norm": "sum",
+  "seed": 0,
+  "clips_seen": 48000,
+  "steps": 1500,
+  "budget_clips": 48000,
+  "stopped_early": false,
+  "wall_min": 9.105318705240885,
+  "clips_per_s_overall": 87.86073567524133,
+  "max_gpu_mem_gb": 12.17,
+  "first_logged_loss": 0.5025745630264282,
+  "last_logged_loss": 0.29993733763694763,
+  "git_commit": "6d2d130703cbec689326d03d24fdbcee8a581c82",
+  "shared_gpu": false,
+  "checkpoint_dir": null
+}

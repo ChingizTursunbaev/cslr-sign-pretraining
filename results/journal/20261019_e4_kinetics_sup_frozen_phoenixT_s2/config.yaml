@@ -1,0 +1,56 @@
+# E4: PHOENIX-2014T frozen ladder, "generic" arm (K400-supervised Hiera, latent features),
+# 100% labels, seed 2.
+# From configs/signrep_frozen_phoenix.yaml (the published PHOENIX-2014 frozen config; there is no
+# published PHOENIX K400-sup config, and the published configs/kinetics_sup_frozen_csl.yaml differs
+# from configs/signrep_frozen_csl.yaml only in feature_root and work_dir).
+# Changed: dataset phoenix2014 -> phoenix2014-T, num_classes 1296 -> 1116 (1115 glosses + blank),
+# feature_root -> E3 cache data/kinetics_sup_features_phoenixT (7096/519/642), random_seed,
+# work_dir (loop/run_experiment.sh rewrites work_dir).
+feeder: dataset.dataloader_video.BaseFeeder
+phase: train
+dataset: phoenix2014-T
+num_epoch: 40
+work_dir: /path/to/repo/results/journal/20261019_e4_kinetics_sup_frozen_phoenixT_s2/work_dir/
+batch_size: 2
+random_seed: 2
+test_batch_size: 2
+num_worker: 4
+device: 0
+log_interval: 10000
+eval_interval: 1
+save_interval: 1
+evaluate_tool: sclite
+loss_weights:
+  SeqCTC: 1.0
+  ConvCTC: 1.0
+  Dist: 25.0
+
+optimizer_args:
+  optimizer: Adam
+  base_lr: 0.0001
+  gamma: 0.5
+  step: [ 20, 35]
+  learning_ratio: 1
+  weight_decay: 0.0001
+  start_epoch: 0
+  nesterov: False
+
+feeder_args:
+  mode: 'train'
+  datatype: 'feature'
+  num_gloss: -1
+  drop_ratio: 1.0
+  frame_interval: 1
+  image_scale: 1.0
+  input_size: 224
+  feature_root: /path/to/repo/data/kinetics_sup_features_phoenixT
+model: slr_network.SLRModel
+decode_mode: beam
+model_args:
+  num_classes: 1116
+  c2d_type: none
+  feature_dim: 768
+  conv_type: 0
+  use_bn: 1
+  share_classifier: True
+  weight_norm: True

@@ -1,0 +1,54 @@
+{
+  "resnet18": {
+    "0": {
+      "dev": 50.0,
+      "test": 49.9,
+      "best_epoch": 35,
+      "host": "LAB1",
+      "gpu": "A100 80GB",
+      "source": "/path/to/repo/logs/rn18_p15_s0_a100 (training), /path/to/repo/logs/rn18_p15_s0_a100_eval (test eval of _best_model.pt)"
+    },
+    "1": {
+      "dev": 50.4,
+      "test": 50.0,
+      "best_epoch": 36,
+      "host": "LAB1",
+      "gpu": "A100 80GB",
+      "source": "/path/to/repo/logs/rn18_p15_s1_a100 (training), /path/to/repo/logs/rn18_p15_s1_a100_eval (test eval of _best_model.pt)"
+    },
+    "2": {
+      "dev": 49.8,
+      "test": 50.3,
+      "best_epoch": 35,
+      "host": "LAB1",
+      "gpu": "A100 80GB",
+      "source": "/path/to/repo/logs/rn18_p15_s2_a100 (training), /path/to/repo/logs/rn18_p15_s2_a100_eval (test eval of _best_model.pt)"
+    }
+  },
+  "signrep": {
+    "0": {
+      "dev": 50.2,
+      "test": 49.4,
+      "best_epoch": 35,
+      "host": "LAB2",
+      "gpu": "RTX 4090",
+      "source": "run family p154090_signrep_s0, values transcribed by the human 2026-11-02"
+    },
+    "1": {
+      "dev": 49.5,
+      "test": 49.2,
+      "best_epoch": 28,
+      "host": "LAB2",
+      "gpu": "RTX 4090",
+      "source": "run family p154090_signrep_s1, values transcribed by the human 2026-11-02"
+    },
+    "2": {
+      "dev": 49.2,
+      "test": 49.3,
+      "best_epoch": 20,
+      "host": "LAB2",
+      "gpu": "RTX 4090",
+      "source": "run family p154090_signrep_s2, values transcribed by the human 2026-11-02"
+    }
+  }
+}

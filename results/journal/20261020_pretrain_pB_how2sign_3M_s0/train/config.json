@@ -1,0 +1,32 @@
+{
+  "corpus": "how2sign",
+  "budget_clips": 3000000,
+  "seed": 0,
+  "out": "results/journal/20261020_pretrain_pB_how2sign_3M_s0/train",
+  "batch": 32,
+  "lr": null,
+  "warmup_clips": null,
+  "schedule": "constant",
+  "mask_ratio": 0.9,
+  "workers": 2,
+  "max_minutes": 0,
+  "log_every": 20,
+  "save_every_clips": 500000,
+  "no_save": false,
+  "ckpt_dir": "checkpoints/partC/20261020_pretrain_pB_how2sign_3M_s0",
+  "min_free_mb": 30000,
+  "lr_effective": 5e-05,
+  "warmup_clips_effective": 150000,
+  "steps": 93750,
+  "corpus_clips": 26051,
+  "checkpoint": "checkpoints/pretrained_encoders/kinetics_mae_hiera_base_16x224.pth",
+  "checkpoint_md5": "50bd5631a45e8288d76ebb748a2a346a",
+  "git_commit": "a8f0042cf7d0b011fa122b2f5f0888d1051ca897",
+  "gpu0_free_mb_at_start": 43294,
+  "gpu0_other_pids_at_start": [
+    145994,
+    3134127
+  ],
+  "torch": "2.3.1+cu118",
+  "recipe": "see scripts/pretrain_continue.py docstring"
+}

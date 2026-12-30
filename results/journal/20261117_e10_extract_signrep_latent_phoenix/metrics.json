@@ -1,0 +1,25 @@
+{
+  "exp": "e10_extract_signrep_latent_phoenix",
+  "kind": "feature_extraction",
+  "date": "20261117",
+  "item": "E10 SignRep pooled latent PHOENIX-2014",
+  "dataset": "PHOENIX-2014",
+  "cache": "data/signrep_latent_features_phoenix",
+  "encoder": "released SignRep (signrep_ckpt.pt, md5 0a0d6e15), feature_key latent (pooled pre-projection, 768-d)",
+  "script": "scripts/extract_signrep_features.py --dataset phoenix --backbone signrep --feature-key latent",
+  "window": 16,
+  "stride": 1,
+  "shards": 2,
+  "limit": 0,
+  "split_counts": {
+    "train": 5671,
+    "dev": 540,
+    "test": 629
+  },
+  "verified": "file set == index, shape (max(num_frames,16)-15, 768), finite, labels == gloss ids",
+  "wall_hours": 19.908,
+  "shared_gpu": true,
+  "gpu_hours": null,
+  "git_commit": "18967f5664cc9c4e4858d9008e3cf206fce5d28b",
+  "git_dirty": true
+}

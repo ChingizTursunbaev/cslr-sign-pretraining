@@ -1,0 +1,514 @@
+{
+  "created": "2026-12-02T19:31:30",
+  "commit": "742d932a8b8c2afd5f35a6b8ac9b2f9ddd6e30ba",
+  "clips": 26051,
+  "raw_sizes": {
+    "1280x720": 26003,
+    "1920x1080": 48
+  },
+  "rule": {
+    "points": "0-5, 8-18, 19-60 (hips excluded)",
+    "conf": 0.5,
+    "extent": "union over all frames",
+    "margin": "0.5 x median shoulder width",
+    "exceed": "shift inside; if side > frame dimension: pad black",
+    "fallback": "both shoulders valid in < 10% of frames -> corpus-median box",
+    "corpus_median_box_rel": [
+      0.5328125,
+      0.5263888888888889,
+      0.9777777777777777
+    ]
+  },
+  "check1_hand_keypoints": {
+    "valid": 100262759,
+    "outside_box": 35222,
+    "share": 0.00035129693568476406
+  },
+  "check2_padded": {
+    "clips": 10239,
+    "share": 0.3930367356339488,
+    "max_pad_fraction_of_side": 0.34585492227979275,
+    "median_pad_fraction_of_side": 0.04509283819628647
+  },
+  "side_over_frame_height": {
+    "median": 0.9777777777777777,
+    "p10": 0.8444444444444444,
+    "p90": 1.1,
+    "max": 2.15
+  },
+  "check3_fallback": {
+    "clips": 1
+  },
+  "check4_mask_unit_overlap": {
+    "uncropped": {
+      "mean": 0.36428443877551026,
+      "median": 0.3596938775510204,
+      "p10": 0.28316326530612246,
+      "p90": 0.4390306122448983
+    },
+    "cropped": {
+      "mean": 0.5427716836734694,
+      "median": 0.5357142857142857,
+      "p10": 0.40816326530612246,
+      "p90": 0.6836734693877551
+    }
+  },
+  "check4_threshold": 0.7,
+  "check4_pass": false,
+  "check5_rrc_hands_cut": {
+    "uncropped": {
+      "hands": 656788,
+      "hands_cut": 12427,
+      "hands_cut_share": 0.018920869443412487
+    },
+    "cropped": {
+      "hands": 657509,
+      "hands_cut": 25151,
+      "hands_cut_share": 0.03825194788208222
+    }
+  },
+  "check6_rendered": [
+    {
+      "name": "-08ZGCviCm4_9-5-rgb_front.mp4",
+      "w": 256,
+      "h": 256,
+      "frames": 74,
+      "decoded": 74,
+      "src_frames": 74,
+      "frames_ok": true,
+      "vf": "pad=iw+0:ih+20:0:0:black,crop=740:740:343:0,scale=256:256:flags=lanczos",
+      "box": [
+        343,
+        0,
+        740
+      ],
+      "pad": [
+        0,
+        0,
+        0,
+        20
+      ],
+      "fallback": false
+    },
+    {
+      "name": "0-n5YbN2IZA_13-5-rgb_front.mp4",
+      "w": 256,
+      "h": 256,
+      "frames": 95,
+      "decoded": 95,
+      "src_frames": 95,
+      "frames_ok": true,
+      "vf": "crop=658:658:370:32,scale=256:256:flags=lanczos",
+      "box": [
+        370,
+        32,
+        658
+      ],
+      "pad": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fallback": false
+    },
+    {
+      "name": "0CecLZXqzZ4_3-8-rgb_front.mp4",
+      "w": 256,
+      "h": 256,
+      "frames": 139,
+      "decoded": 139,
+      "src_frames": 139,
+      "frames_ok": true,
+      "vf": "pad=iw+0:ih+46:0:0:black,crop=766:766:256:0,scale=256:256:flags=lanczos",
+      "box": [
+        256,
+        0,
+        766
+      ],
+      "pad": [
+        0,
+        0,
+        0,
+        46
+      ],
+      "fallback": false
+    },
+    {
+      "name": "0qYzADqK-Z4_2-8-rgb_front.mp4",
+      "w": 256,
+      "h": 256,
+      "frames": 162,
+      "decoded": 162,
+      "src_frames": 162,
+      "frames_ok": true,
+      "vf": "crop=678:678:288:42,scale=256:256:flags=lanczos",
+      "box": [
+        288,
+        42,
+        678
+      ],
+      "pad": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fallback": false
+    },
+    {
+      "name": "0rsdwK7sHjE_6-5-rgb_front.mp4",
+      "w": 256,
+      "h": 256,
+      "frames": 53,
+      "decoded": 53,
+      "src_frames": 53,
+      "frames_ok": true,
+      "vf": "crop=636:636:393:71,scale=256:256:flags=lanczos",
+      "box": [
+        393,
+        71,
+        636
+      ],
+      "pad": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fallback": false
+    },
+    {
+      "name": "0tyxKl8Uzy4_1-8-rgb_front.mp4",
+      "w": 256,
+      "h": 256,
+      "frames": 192,
+      "decoded": 192,
+      "src_frames": 192,
+      "frames_ok": true,
+      "vf": "crop=688:688:337:32,scale=256:256:flags=lanczos",
+      "box": [
+        337,
+        32,
+        688
+      ],
+      "pad": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fallback": false
+    },
+    {
+      "name": "1GyeOHDF49k_2-5-rgb_front.mp4",
+      "w": 256,
+      "h": 256,
+      "frames": 91,
+      "decoded": 91,
+      "src_frames": 91,
+      "frames_ok": true,
+      "vf": "pad=iw+0:ih+24:0:0:black,crop=744:744:333:0,scale=256:256:flags=lanczos",
+      "box": [
+        333,
+        0,
+        744
+      ],
+      "pad": [
+        0,
+        0,
+        0,
+        24
+      ],
+      "fallback": false
+    },
+    {
+      "name": "1bYIR6SR9Qs_2-8-rgb_front.mp4",
+      "w": 256,
+      "h": 256,
+      "frames": 281,
+      "decoded": 281,
+      "src_frames": 281,
+      "frames_ok": true,
+      "vf": "crop=718:718:284:2,scale=256:256:flags=lanczos",
+      "box": [
+        284,
+        2,
+        718
+      ],
+      "pad": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fallback": false
+    },
+    {
+      "name": "1d3UApdR58M_6-8-rgb_front.mp4",
+      "w": 256,
+      "h": 256,
+      "frames": 103,
+      "decoded": 103,
+      "src_frames": 103,
+      "frames_ok": true,
+      "vf": "crop=668:668:344:52,scale=256:256:flags=lanczos",
+      "box": [
+        344,
+        52,
+        668
+      ],
+      "pad": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fallback": false
+    },
+    {
+      "name": "1th1WRwLP30_14-8-rgb_front.mp4",
+      "w": 256,
+      "h": 256,
+      "frames": 219,
+      "decoded": 219,
+      "src_frames": 219,
+      "frames_ok": true,
+      "vf": "crop=674:674:236:46,scale=256:256:flags=lanczos",
+      "box": [
+        236,
+        46,
+        674
+      ],
+      "pad": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fallback": false
+    },
+    {
+      "name": "21GuMyj5bUw_3-5-rgb_front.mp4",
+      "w": 256,
+      "h": 256,
+      "frames": 176,
+      "decoded": 176,
+      "src_frames": 176,
+      "frames_ok": true,
+      "vf": "pad=iw+0:ih+12:0:0:black,crop=732:732:295:0,scale=256:256:flags=lanczos",
+      "box": [
+        295,
+        0,
+        732
+      ],
+      "pad": [
+        0,
+        0,
+        0,
+        12
+      ],
+      "fallback": false
+    },
+    {
+      "name": "2fTOklTjdMM_16-1-rgb_front.mp4",
+      "w": 256,
+      "h": 256,
+      "frames": 92,
+      "decoded": 92,
+      "src_frames": 92,
+      "frames_ok": true,
+      "vf": "crop=564:564:382:106,scale=256:256:flags=lanczos",
+      "box": [
+        382,
+        106,
+        564
+      ],
+      "pad": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fallback": false
+    },
+    {
+      "name": "3IN4lL2Emjg_15-5-rgb_front.mp4",
+      "w": 256,
+      "h": 256,
+      "frames": 184,
+      "decoded": 184,
+      "src_frames": 184,
+      "frames_ok": true,
+      "vf": "crop=648:648:342:72,scale=256:256:flags=lanczos",
+      "box": [
+        342,
+        72,
+        648
+      ],
+      "pad": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fallback": false
+    },
+    {
+      "name": "CsdpA_b5P8Q_0-5-rgb_front.mp4",
+      "w": 256,
+      "h": 256,
+      "frames": 66,
+      "decoded": 66,
+      "src_frames": 66,
+      "frames_ok": true,
+      "vf": "crop=658:658:323:52,scale=256:256:flags=lanczos",
+      "box": [
+        323,
+        52,
+        658
+      ],
+      "pad": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fallback": false
+    },
+    {
+      "name": "DXZnIJIa918_7-8-rgb_front.mp4",
+      "w": 256,
+      "h": 256,
+      "frames": 127,
+      "decoded": 127,
+      "src_frames": 127,
+      "frames_ok": true,
+      "vf": "crop=612:612:374:104,scale=256:256:flags=lanczos",
+      "box": [
+        374,
+        104,
+        612
+      ],
+      "pad": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fallback": false
+    },
+    {
+      "name": "DxHtXNKvCDA_11-5-rgb_front.mp4",
+      "w": 256,
+      "h": 256,
+      "frames": 126,
+      "decoded": 126,
+      "src_frames": 126,
+      "frames_ok": true,
+      "vf": "crop=658:658:359:62,scale=256:256:flags=lanczos",
+      "box": [
+        359,
+        62,
+        658
+      ],
+      "pad": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fallback": false
+    },
+    {
+      "name": "aE7Yb_KJLUk_5-8-rgb_front.mp4",
+      "w": 256,
+      "h": 256,
+      "frames": 129,
+      "decoded": 129,
+      "src_frames": 129,
+      "frames_ok": true,
+      "vf": "crop=628:628:373:92,scale=256:256:flags=lanczos",
+      "box": [
+        373,
+        92,
+        628
+      ],
+      "pad": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fallback": false
+    },
+    {
+      "name": "bFWnB7lyEh8_6-8-rgb_front.mp4",
+      "w": 256,
+      "h": 256,
+      "frames": 78,
+      "decoded": 78,
+      "src_frames": 78,
+      "frames_ok": true,
+      "vf": "pad=iw+0:ih+378:0:115:black,crop=1098:1098:182:0,scale=256:256:flags=lanczos",
+      "box": [
+        182,
+        -115,
+        1098
+      ],
+      "pad": [
+        0,
+        115,
+        0,
+        263
+      ],
+      "fallback": false
+    },
+    {
+      "name": "cG6jFsMdpnw_1-8-rgb_front.mp4",
+      "w": 256,
+      "h": 256,
+      "frames": 59,
+      "decoded": 59,
+      "src_frames": 59,
+      "frames_ok": true,
+      "vf": "crop=684:684:344:36,scale=256:256:flags=lanczos",
+      "box": [
+        344,
+        36,
+        684
+      ],
+      "pad": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "fallback": false
+    },
+    {
+      "name": "cbBb4MkVqQw_12-5-rgb_front.mp4",
+      "w": 256,
+      "h": 256,
+      "frames": 176,
+      "decoded": 176,
+      "src_frames": 176,
+      "frames_ok": true,
+      "vf": "pad=iw+0:ih+62:0:0:black,crop=782:782:356:0,scale=256:256:flags=lanczos",
+      "box": [
+        356,
+        0,
+        782
+      ],
+      "pad": [
+        0,
+        0,
+        0,
+        62
+      ],
+      "fallback": false
+    }
+  ],
+  "windows": 2000,
+  "runtime_s": 112.5
+}

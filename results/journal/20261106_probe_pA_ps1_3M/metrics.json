@@ -1,0 +1,57 @@
+{
+  "exp": "probe_pA_ps1_3M",
+  "kind": "gloss_probe",
+  "date": "20261106",
+  "item": "P7 dev-CV probe (CPU, from the P7 extraction cache)",
+  "checkpoint": "checkpoints/partC/20261102_pretrain_pA_kinetics_3M_s1/clips_3000000.pth",
+  "checkpoint_md5": "860ea3ef3bcc3af31344ab1bcb9fd407",
+  "checkpoint_clips_seen": 3000000,
+  "dev_feature_cache": "data/partC_pA_ps1_3M_csl/dev",
+  "probe": {
+    "mode": "dev-cv",
+    "map": 0.032189398135861066,
+    "map_shuffled": 0.012487156311218857,
+    "prevalence_floor": 0.005267055754520934,
+    "glosses_evaluated": 1344,
+    "dev_clips": 1077,
+    "train_clips": null,
+    "ridge_lambda": 100.0,
+    "rows_per_clip_cap": 250,
+    "folds": 5,
+    "map_gloss_ci95": [
+      0.027932799969213377,
+      0.036810713988068046
+    ],
+    "map_gloss_se": 0.0021977291669213967,
+    "bootstrap_reps": 1000,
+    "map_cv_repeats": [
+      0.03219969427907813,
+      0.03154893459578838,
+      0.03051795383901926,
+      0.031066046791695796,
+      0.030242310765065044,
+      0.02963976081384639,
+      0.03082390056778436,
+      0.03139263883810647,
+      0.029923956669366578,
+      0.03010185967601037
+    ],
+    "map_cv_mean": 0.03074570568357608,
+    "map_cv_std": 0.0008099873399928272,
+    "scores_file": "results/journal/20261106_probe_pA_ps1_3M/probe_scores.npz"
+  },
+  "map": 0.032189398135861066,
+  "map_shuffled": 0.012487156311218857,
+  "prevalence_floor": 0.005267055754520934,
+  "map_cv_mean": 0.03074570568357608,
+  "map_cv_std": 0.0008099873399928272,
+  "map_gloss_ci95": [
+    0.027932799969213377,
+    0.036810713988068046
+  ],
+  "map_gloss_se": 0.0021977291669213967,
+  "scores_file": "results/journal/20261106_probe_pA_ps1_3M/probe_scores.npz",
+  "protocol": "dev-cv, identical to loop/run_probe.sh step 5; dev features taken from the P7 CSL-Daily extraction cache instead of a re-extraction (same extractor; verified 2026-11-06 that run_probe's dev features equal the extraction caches exactly, 1077/1077 files, max abs diff 0.0, for P-D 3M and P-A 3M seed 0)",
+  "gpu_used": false,
+  "git_commit": "bf9a6cf1ddf7716ed60d206d9b3dd27b632d85ab"
+}

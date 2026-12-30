@@ -1,0 +1,40 @@
+{
+  "exp": "b1_extract_p6a_500k_phoenix",
+  "kind": "feature_extraction",
+  "date": "20261125",
+  "item": "B1 p6a 500k PHOENIX-2014 extraction",
+  "dataset": "phoenix2014",
+  "checkpoint": "checkpoints/partC/20261102_p6a_pB_mask08_pairs_500k_s0/clips_500000.pth",
+  "checkpoint_md5": "96a9f1ffe22d878a1ae69e1a0e12b924",
+  "feature_key": "latent",
+  "cache": "data/partC_b1_p6a_500k_phoenix",
+  "split_counts": {
+    "train": 5671,
+    "dev": 540,
+    "test": 629
+  },
+  "expected_counts": {
+    "train": 5671,
+    "dev": 540,
+    "test": 629
+  },
+  "feature_dim": 768,
+  "window": 16,
+  "stride": 1,
+  "verified": "file set == index, shape (max(num_frames,16)-15, 768), finite, labels == gloss ids",
+  "limit": null,
+  "shards": 2,
+  "test": false,
+  "shared_gpu": true,
+  "gate_shared_gpu": "true",
+  "other_gpu_pids_seen": [
+    74154,
+    3692457,
+    3692458,
+    3692462
+  ],
+  "wall_hours": 8.529,
+  "gpu_hours": null,
+  "git_commit": "08c79cbeb38b6172340acd1aa3e0f73023cc121b",
+  "git_dirty": true
+}

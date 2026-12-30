@@ -1,0 +1,1 @@
+{"mode": "dev-cv", "map": 0.03151970181308911, "map_shuffled": 0.011237587743121105, "prevalence_floor": 0.005267055754520934, "glosses_evaluated": 1344, "dev_clips": 1077, "train_clips": null, "ridge_lambda": 100.0, "rows_per_clip_cap": 250, "folds": 5}

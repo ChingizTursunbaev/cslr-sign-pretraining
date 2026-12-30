@@ -1,0 +1,46 @@
+{
+  "exp": "extract_b2_pD_ps2_3M_csl",
+  "kind": "feature_extraction",
+  "date": "20261130",
+  "item": "B2 pD seed 2 csl",
+  "dataset": "CSL-Daily",
+  "checkpoint": "checkpoints/partC/20261130_pretrain_pD_how2sign_regmean_3M_s2/clips_3000000.pth",
+  "checkpoint_md5": "31467e62c41a3b927345a4508d8e49ec",
+  "feature_key": "latent",
+  "cache": "data/partC_b2_pD_ps2_3M_csl",
+  "split_counts": {
+    "train": 18401,
+    "dev": 1077,
+    "test": 1176
+  },
+  "expected_counts": {
+    "train": 18401,
+    "dev": 1077,
+    "test": 1176
+  },
+  "feature_dim": 768,
+  "window": 16,
+  "stride": 1,
+  "verified": "file set == index, shape (max(num_frames,16)-15, 768), finite, labels == gloss ids",
+  "limit": null,
+  "shards": 2,
+  "test": false,
+  "shared_gpu": true,
+  "gate_shared_gpu": "true",
+  "other_gpu_pids_seen": [
+    47015,
+    147449,
+    147583,
+    147739,
+    1108980,
+    1108981,
+    1274149,
+    1274160,
+    1274171,
+    2650794
+  ],
+  "wall_hours": 24.558,
+  "gpu_hours": null,
+  "git_commit": "15583d7a0b76bcf8758c02db252daa5cef8c2bc9",
+  "git_dirty": true
+}

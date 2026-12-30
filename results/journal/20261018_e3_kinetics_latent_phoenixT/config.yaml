@@ -1,0 +1,11 @@
+# E3 feature extraction (written by loop/run_extraction.sh)
+dataset: phoenix2014-T
+encoder: kinetics_latent
+backbone: kinetics
+feature_key: latent
+script: scripts/extract_signrep_features.py
+frame_root: CorrNet/dataset/phoenix2014-T/features/fullFrame-256x256px
+cache: data/kinetics_latent_features_phoenixT
+window: 16
+stride: 1
+limit: 0

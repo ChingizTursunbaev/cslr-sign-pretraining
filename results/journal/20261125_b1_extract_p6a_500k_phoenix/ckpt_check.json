@@ -1,0 +1,1 @@
+{"checkpoint": "/path/to/repo/checkpoints/partC/20261102_p6a_pB_mask08_pairs_500k_s0/clips_500000.pth", "backbone_tensors": 298, "missing": 0, "differ": 0, "latent_shape": [1, 768], "latent_finite": true, "loadable": true}

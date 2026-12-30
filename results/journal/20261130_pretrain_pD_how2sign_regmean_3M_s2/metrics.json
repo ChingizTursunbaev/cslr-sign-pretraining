@@ -1,0 +1,61 @@
+{
+  "exp": "pretrain_pD_how2sign_regmean_3M_s2",
+  "kind": "pretraining",
+  "date": "20261130",
+  "item": "B2 pD seed 2",
+  "machine": "lab1",
+  "gpu": "A100 80GB, physical device 0",
+  "corpus": "how2sign",
+  "objective": "signrep-regmean",
+  "budget_clips": 3000000,
+  "seed": 2,
+  "recipe": "scripts/pretrain_continue.py --objective signrep --reg-norm mean --schedule constant, lr 5e-5, warmup 5%, batch 32 = 16 videos x 2 windows, mask 0.8, K400-MAE 50bd5631, no pixel decoder; SignRep sign priors from How2Sign 2D OpenPose + var + cov + adversarial style; see docs/pD_objective_spec.md",
+  "reg_norm": "mean",
+  "max_gpu_mem_gb": 6.96,
+  "clips_done": 3000000,
+  "steps": 93750,
+  "first_logged_loss": 10.623470306396484,
+  "final_loss": 1.8258899450302124,
+  "loss_curve": "results/journal/20261130_pretrain_pD_how2sign_regmean_3M_s2/train/train_log.jsonl",
+  "checkpoints": [
+    "checkpoints/partC/20261130_pretrain_pD_how2sign_regmean_3M_s2/clips_500000.pth",
+    "checkpoints/partC/20261130_pretrain_pD_how2sign_regmean_3M_s2/clips_1000000.pth",
+    "checkpoints/partC/20261130_pretrain_pD_how2sign_regmean_3M_s2/clips_1500000.pth",
+    "checkpoints/partC/20261130_pretrain_pD_how2sign_regmean_3M_s2/clips_2000000.pth",
+    "checkpoints/partC/20261130_pretrain_pD_how2sign_regmean_3M_s2/clips_2500000.pth",
+    "checkpoints/partC/20261130_pretrain_pD_how2sign_regmean_3M_s2/clips_3000000.pth",
+    "checkpoints/partC/20261130_pretrain_pD_how2sign_regmean_3M_s2/last.pth"
+  ],
+  "final_checkpoint_md5": "df4214569426e280fbd6f2badb287a46",
+  "final_checkpoint_loads": {
+    "checkpoint": "/path/to/repo/checkpoints/partC/20261130_pretrain_pD_how2sign_regmean_3M_s2/last.pth",
+    "backbone_tensors": 298,
+    "missing": 0,
+    "differ": 0,
+    "latent_shape": [
+      1,
+      768
+    ],
+    "latent_finite": true,
+    "loadable": true
+  },
+  "dataloader_workers": 10,
+  "clips_per_s_overall": 96.07645419228406,
+  "test": false,
+  "shared_gpu": true,
+  "gate_shared_gpu": "true",
+  "other_gpu_pids_seen": [
+    317965,
+    317973,
+    318185,
+    1853740,
+    1855637,
+    1855849,
+    2133851,
+    2133853
+  ],
+  "wall_hours": 8.677,
+  "gpu_hours": null,
+  "git_commit": "742d932a8b8c2afd5f35a6b8ac9b2f9ddd6e30ba",
+  "git_dirty": true
+}
